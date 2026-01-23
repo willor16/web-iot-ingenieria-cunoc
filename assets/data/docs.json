@@ -1,0 +1,44 @@
+[
+  {
+    "id": "T01",
+    "title": "ESP32 DATALOGGER: GUÍA DE IMPLEMENTACIÓN",
+    "type": "TUTORIAL",
+    "intro": "En este manual aprenderás a configurar un ESP32 para enviar datos de temperatura a Firebase Realtime Database sin usar un servidor intermedio.",
+    "requirements": ["ESP32 DevKit V1", "Sensor DHT11", "Cuenta de Google (Firebase)", "Cable Micro-USB"],
+    "steps": [
+      {
+        "stepTitle": "1. Configuración de la Base de Datos (Firebase)",
+        "content": "Ingresa a la consola de Firebase, crea un proyecto nuevo y selecciona 'Realtime Database'. Es crucial configurar las reglas en modo prueba para iniciar.",
+        "code": "{\n  \"rules\": {\n    \".read\": true,\n    \".write\": true\n  }\n}",
+        "image": "assets/img/firebase-setup.png"
+      },
+      {
+        "stepTitle": "2. Diagrama de Conexión",
+        "content": "Conecta el pin de datos del DHT11 al GPIO 4 del ESP32. Asegúrate de usar una resistencia Pull-Up si tu módulo no la tiene.",
+        "code": null,
+        "image": null
+      },
+      {
+        "stepTitle": "3. Código del Microcontrolador",
+        "content": "Carga el siguiente código usando PlatformIO o Arduino IDE. Recuerda cambiar el SSID y PASSWORD.",
+        "code": "#include <WiFi.h>\n#include <FirebaseESP32.h>\n\nvoid setup() {\n  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);\n}",
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "DB-SETUP",
+    "title": "CONFIGURACIÓN DE VERCEL POSTGRES",
+    "type": "RESOURCE",
+    "intro": "Guía rápida para desplegar una base de datos SQL gratuita en Vercel y conectarla a tu proyecto.",
+    "requirements": ["Cuenta de Vercel", "Node.js instalado", "Git CLI"],
+    "steps": [
+      {
+        "stepTitle": "Paso 1: Crear el Storage",
+        "content": "En tu dashboard de Vercel, ve a la pestaña Storage y selecciona Postgres. Dale un nombre a tu base de datos (ej: iot_db).",
+        "code": null,
+        "image": null
+      }
+    ]
+  }
+]

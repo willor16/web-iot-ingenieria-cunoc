@@ -33,20 +33,27 @@ function renderTemplates(templates) {
         card.className = "card";
 
         card.innerHTML = `
-            <div class="card-header tech-font">
-                <span class="cyan">[${t.difficulty}]</span>
-                <span>ID: ${t.id}</span>
-            </div>
-            <h3>${t.title}</h3>
-            <p>${t.desc}</p>
-            <div class="tags" style="margin-bottom:15px">
-                <span class="tag">${t.hardware}</span>
-                <span class="tag">${t.platform}</span>
-            </div>
-            <a href="${t.downloadUrl}" class="download-btn">
-                DESCARGAR_ZIP ↓
-            </a>
-        `;
+    <div class="card-header tech-font">
+        <span class="cyan">[${t.difficulty}]</span>
+        <span>ID: ${t.id}</span>
+    </div>
+    <h3>${t.title}</h3>
+    <p>${t.desc}</p>
+    <div class="tags" style="margin-bottom:15px">
+        <span class="tag">${t.hardware}</span>
+        <span class="tag">${t.platform}</span>
+    </div>
+    
+    <div style="display: flex; gap: 10px; margin-top: 15px;">
+        <a href="doc.html?id=${t.id}" class="download-btn" style="background: transparent; color: #fff; border-color: #555;">
+            LEER MANUAL 👁
+        </a>
+        
+        <a href="${t.downloadUrl}" class="download-btn">
+            DESCARGAR ↓
+        </a>
+    </div>
+    `;
         grid.appendChild(card);
     });
 }
