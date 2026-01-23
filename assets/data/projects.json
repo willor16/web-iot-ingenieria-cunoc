@@ -1,0 +1,35 @@
+[
+{
+    "id": "01",
+    "title": "MONITOREO DE VIBRACIÓN",
+    "desc": "Análisis espectral y monitoreo en tiempo real de maquinaria rotativa.",
+    "tech": ["IoT", "Firebase", "Web App"],
+    "url": "https://monitoreovibracion.web.app/",
+    "status": "ONLINE"
+},
+
+{
+        "id": "02",
+        "title": "Riego inteligente",
+        "desc": "sistema de riego mediante sensores y api satelital open mateo.",
+        "tech": ["Vercel", "Mechanical Eng", "Calc"],
+        "url": "https://cowas.vercel.app",
+        "status": "ONLINE"
+    },
+{
+    "id": "03",
+    "title": "RESISTENCIA DE MATERIALES",
+    "desc": "Cálculo computacional de esfuerzos, deformaciones y propiedades mecánicas.",
+    "tech": ["Vercel", "Civil Eng", "Calc"],
+    "url": "https://resistenciademateriales.vercel.app/",
+    "status": "ONLINE"
+},
+{
+    "id": "04",
+    "title": "VIBRACIONES 2025 (SS)",
+    "desc": "Dashboard de nueva generación para gestión de datos vibracionales.",
+    "tech": ["Next.js", "Analytics", "Beta"],
+    "url": "https://vibraciones2025ss.vercel.app/",
+    "status": "BETA"
+}
+]
