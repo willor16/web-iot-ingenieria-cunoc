@@ -143,3 +143,88 @@ footer { text-align: center; padding: 40px; color: #444; font-size: 0.8rem; font
     .hero h1 { font-size: 2.5rem; }
     .social-grid { grid-template-columns: 1fr 1fr; }
 }
+
+/* --- AGREGAR ESTO AL FINAL DE TU CSS --- */
+
+/* 1. BARRA DE SISTEMA SUPERIOR (TOP BAR) */
+.top-system-bar {
+    background-color: #000; /* Fondo negro puro */
+    color: #555; /* Texto gris oscuro sutil */
+    font-size: 0.65rem; /* Letra muy pequeña, tipo consola */
+    padding: 8px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #1a1a1a;
+    letter-spacing: 1px;
+}
+
+.top-system-bar .divider {
+    color: #333;
+    margin: 0 8px;
+}
+
+.top-system-bar .dev-info span {
+    font-weight: bold;
+}
+
+/* Animación del cursor parpadeante en la barra superior */
+.blink {
+    animation: blinker 1s linear infinite;
+    color: var(--accent-orange);
+    font-weight: bold;
+}
+
+@keyframes blinker { 50% { opacity: 0; } }
+
+/* Responsive para la barra superior */
+@media (max-width: 600px) {
+    .top-system-bar {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+    }
+}
+
+
+/* 2. FOOTER PERSONALIZADO (Credenciales) */
+footer {
+    border-top: 1px solid #1a1a1a;
+    background: linear-gradient(to top, #080808, #050505);
+    padding: 60px 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.dev-credit {
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    color: var(--text-primary);
+}
+
+.uni-credit {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+}
+
+.tech-stack-mini {
+    font-size: 0.65rem;
+    color: #444;
+    border-top: 1px solid #222;
+    border-bottom: 1px solid #222;
+    padding: 10px 0;
+    margin: 15px 0;
+    letter-spacing: 2px;
+}
+
+.copyright {
+    font-size: 0.7rem;
+    color: #333;
+}
