@@ -10,7 +10,7 @@
         "stepTitle": "1. Configuración de la Base de Datos (Firebase)",
         "content": "Ingresa a la consola de Firebase, crea un proyecto nuevo y selecciona 'Realtime Database'. Es crucial configurar las reglas en modo prueba para iniciar.",
         "code": "{\n  \"rules\": {\n    \".read\": true,\n    \".write\": true\n  }\n}",
-        "image": "assets/img/firebase-setup.png"
+        "image": null
       },
       {
         "stepTitle": "2. Diagrama de Conexión",
@@ -27,17 +27,17 @@
     ]
   },
   {
-    "id": "DB-SETUP",
-    "title": "CONFIGURACIÓN DE VERCEL POSTGRES",
-    "type": "RESOURCE",
-    "intro": "Guía rápida para desplegar una base de datos SQL gratuita en Vercel y conectarla a tu proyecto.",
-    "requirements": ["Cuenta de Vercel", "Node.js instalado", "Git CLI"],
+    "id": "TUT-01",
+    "title": "TUTORIAL: CONECTAR ESP32 A FIREBASE",
+    "type": "VIDEO_LESSON",
+    "intro": "Tutorial en video paso a paso para la conexión segura, autenticación y envío de datos.",
+    "youtubeId": "9QozCA2DqV0",
+    "requirements": ["ESP32", "Cable USB", "PC"],
     "steps": [
       {
-        "stepTitle": "Paso 1: Crear el Storage",
-        "content": "En tu dashboard de Vercel, ve a la pestaña Storage y selecciona Postgres. Dale un nombre a tu base de datos (ej: iot_db).",
-        "code": null,
-        "image": null
+        "stepTitle": "Resumen de la lección",
+        "content": "En este video cubrimos la creación de secretos en Firebase y el uso de la librería oficial de Mobizt.",
+        "code": null
       }
     ]
   }

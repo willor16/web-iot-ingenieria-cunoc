@@ -1,0 +1,26 @@
+[
+  {
+    "id": "TUT-01",
+    "title": "CONECTAR ESP32 A FIREBASE",
+    "desc": "Aprende a realizar la conexión segura, autenticación y envío de datos JSON en tiempo real.",
+    "youtubeId": "9QozCA2DqV0", 
+    "tags": ["ESP32", "Firebase", "C++"],
+    "level": "INTERMEDIO"
+  },
+  {
+    "id": "TUT-02",
+    "title": "USO DE SENSORES INDUCTIVOS",
+    "desc": "Principios de funcionamiento y cómo conectarlos a un microcontrolador usando optoacopladores.",
+    "youtubeId": "fJ374R_tUiw",
+    "tags": ["Sensores", "Hardware", "Arduino"],
+    "level": "BÁSICO"
+  },
+  {
+    "id": "TUT-03",
+    "title": "API REST CON VERCEL",
+    "desc": "Cómo crear tu propia API Serverless para recibir datos de IoT sin pagar servidores.",
+    "youtubeId": "P7d118N62_s",
+    "tags": ["Vercel", "NodeJS", "Backend"],
+    "level": "AVANZADO"
+  }
+]
