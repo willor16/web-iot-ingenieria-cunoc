@@ -1,0 +1,145 @@
+/* --- CONFIGURACIÓN BASE E INGENIERÍA --- */
+:root {
+    --bg-color: #050505;
+    --text-primary: #e0e0e0;
+    --text-dim: #888888;
+    --accent-cyan: #00f3ff; /* Cian Eléctrico */
+    --accent-orange: #ff9900; /* Naranja Seguridad */
+    --grid-line: rgba(0, 243, 255, 0.07);
+    --border-light: 1px solid rgba(255, 255, 255, 0.1);
+    --font-tech: 'Space Mono', monospace;
+    --font-body: 'Inter', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    /* Fondo de papel milimétrico técnico */
+    background-image: 
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 40px 40px;
+    min-height: 100vh;
+}
+
+/* --- TIPOGRAFÍA Y UTILIDADES --- */
+.tech-font { font-family: var(--font-tech); text-transform: uppercase; letter-spacing: 1px; }
+.orange { color: var(--accent-orange); }
+.cyan { color: var(--accent-cyan); }
+
+/* --- HEADER (HUD SUPERIOR) --- */
+header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 5%;
+    border-bottom: 1px solid rgba(0, 243, 255, 0.2);
+    background: rgba(5, 5, 5, 0.9);
+    backdrop-filter: blur(5px);
+    position: sticky; top: 0; z-index: 100;
+}
+
+.logo { font-size: 1.2rem; font-weight: 700; border-left: 3px solid var(--accent-orange); padding-left: 10px; }
+.status-indicator { width: 8px; height: 8px; background: var(--accent-cyan); border-radius: 50%; display: inline-block; box-shadow: 0 0 10px var(--accent-cyan); animation: pulse 2s infinite; }
+
+@keyframes pulse { 0% { opacity: 0.5; } 50% { opacity: 1; } 100% { opacity: 0.5; } }
+
+/* --- HERO SECTION --- */
+.hero {
+    padding: 80px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.hero h1 {
+    font-family: var(--font-tech);
+    font-size: clamp(2rem, 5vw, 4rem); /* Responsive font size */
+    line-height: 1.1;
+    margin-bottom: 20px;
+    border-left: 1px solid var(--text-dim);
+    padding-left: 20px;
+}
+
+.hero p { color: var(--text-dim); max-width: 600px; line-height: 1.6; margin-bottom: 40px; }
+
+/* --- GRID DE PROYECTOS --- */
+.projects-section { padding: 40px 5%; max-width: 1400px; margin: 0 auto; }
+.section-title { 
+    display: flex; align-items: center; gap: 10px; margin-bottom: 30px; 
+    font-size: 0.9rem; color: var(--accent-cyan);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+/* TARJETA DE PROYECTO (Estilo Industrial) */
+.card {
+    background: rgba(20, 20, 20, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    position: relative;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    overflow: hidden;
+}
+
+.card:hover {
+    border-color: var(--accent-cyan);
+    transform: translateY(-5px);
+    background: rgba(0, 243, 255, 0.03);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Decoraciones en las esquinas de las tarjetas */
+.card::before { content: ''; position: absolute; top: 0; left: 0; width: 0; height: 2px; background: var(--accent-cyan); transition: 0.3s; }
+.card::after { content: ''; position: absolute; bottom: 0; right: 0; width: 0; height: 2px; background: var(--accent-cyan); transition: 0.3s; }
+.card:hover::before, .card:hover::after { width: 100%; }
+
+.card-header { display: flex; justify-content: space-between; margin-bottom: 15px; font-size: 0.8rem; color: var(--accent-orange); }
+.card h3 { font-size: 1.4rem; margin-bottom: 10px; font-weight: 600; }
+.card p { font-size: 0.9rem; color: #aaa; margin-bottom: 20px; }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag { font-size: 0.7rem; padding: 4px 8px; border: 1px solid #333; color: #666; font-family: var(--font-tech); }
+
+/* --- CONTACTO / REDES (ESTILO COMUNICACIONES) --- */
+.contact-section { padding: 80px 5%; border-top: 1px solid #222; margin-top: 60px; background: #080808; }
+.social-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 15px;
+    border: 1px solid #333;
+    color: var(--text-dim);
+    text-decoration: none;
+    font-family: var(--font-tech);
+    font-size: 0.8rem;
+    transition: 0.3s;
+    background: #0a0a0a;
+}
+
+.social-btn:hover {
+    border-color: var(--accent-orange);
+    color: var(--accent-orange);
+    background: rgba(255, 153, 0, 0.05);
+}
+
+/* --- FOOTER --- */
+footer { text-align: center; padding: 40px; color: #444; font-size: 0.8rem; font-family: var(--font-tech); }
+
+/* --- RESPONSIVE MOBILE --- */
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.5rem; }
+    .social-grid { grid-template-columns: 1fr 1fr; }
+}
