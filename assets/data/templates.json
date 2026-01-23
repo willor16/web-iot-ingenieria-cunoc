@@ -1,0 +1,32 @@
+[
+  {
+    "id": "T01",
+    "title": "ESP32 DATALOGGER WIFI",
+    "desc": "Plantilla base para enviar datos de sensores a Google Sheets y Firebase sin servidor intermedio.",
+    "hardware": "ESP32",
+    "platform": "Firebase",
+    "difficulty": "Easy",
+    "downloadUrl": "#",
+    "demoUrl": "#"
+  },
+  {
+    "id": "T02",
+    "title": "DASHBOARD INDUSTRIAL V1",
+    "desc": "Interfaz SCADA web simple usando HTML/JS puro y MQTT sobre WebSockets.",
+    "hardware": "Arduino/ESP",
+    "platform": "Vercel",
+    "difficulty": "Medium",
+    "downloadUrl": "#",
+    "demoUrl": "#"
+  },
+  {
+    "id": "T03",
+    "title": "CONTROL PID & PLOTTER",
+    "desc": "Gráficas en tiempo real (Chart.js) para sintonización de lazos de control PID vía web.",
+    "hardware": "ESP32",
+    "platform": "Web Serial",
+    "difficulty": "Hard",
+    "downloadUrl": "#",
+    "demoUrl": "#"
+  }
+]

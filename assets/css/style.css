@@ -228,3 +228,127 @@ footer {
     font-size: 0.7rem;
     color: #333;
 }
+
+
+
+/* --- ESTILOS PARA LA PÁGINA DE PLANTILLAS --- */
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #333;
+    align-items: center;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 1px solid #444;
+    color: #888;
+    padding: 5px 15px;
+    font-family: var(--font-tech);
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover, .filter-btn.active {
+    border-color: var(--accent-cyan);
+    color: var(--accent-cyan);
+    background: rgba(0, 243, 255, 0.05);
+}
+
+/* Botón de descarga en la tarjeta */
+.download-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    background: #1a1a1a;
+    border: 1px solid var(--accent-orange);
+    color: var(--accent-orange);
+    font-family: var(--font-tech);
+    font-size: 0.75rem;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.download-btn:hover {
+    background: var(--accent-orange);
+    color: #000;
+    font-weight: bold;
+}
+
+/* --- ANIMACIÓN DE MENÚ DE NAVEGACIÓN (TIPO ESCÁNER) --- */
+
+/* 1. Configuración base de los enlaces del menú */
+nav a {
+    position: relative; /* Necesario para los efectos absolutos */
+    padding: 5px 0;
+    overflow: hidden; /* Para que el escáner no se salga del texto */
+    transition: color 0.3s, text-shadow 0.3s;
+}
+
+/* 2. La "luz" del escáner (Pseudo-elemento) */
+nav a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; /* Ubicado justo debajo del texto */
+    left: 0;
+    width: 100%;
+    height: 2px; /* Grosor de la línea de luz */
+    
+    /* El truco: Un degradado que va de transparente -> color brillante -> transparente */
+    background: linear-gradient(
+        90deg, 
+        transparent 0%, 
+        var(--accent-cyan) 50%, 
+        transparent 100%
+    );
+    background-size: 200% auto; /* Hacemos el fondo más grande para poder moverlo */
+    
+    opacity: 0; /* Oculto por defecto */
+    transition: opacity 0.3s ease;
+}
+
+/* 3. Animación Keyframe (El movimiento del escáner) */
+@keyframes scan-flow {
+    0% { background-position: -100% 0; } /* Empieza fuera a la izquierda */
+    100% { background-position: 200% 0; } /* Termina fuera a la derecha */
+}
+
+/* --- ESTADOS ACTIVOS Y HOVER --- */
+
+/* Cuando pasas el mouse por encima */
+nav a:hover {
+    color: var(--accent-cyan) !important; /* Fuerza el color cian */
+    text-shadow: 0 0 8px rgba(0, 243, 255, 0.5); /* Un pequeño brillo de neón */
+}
+
+/* Mostrar y animar la línea de luz al pasar el mouse */
+nav a:hover::after {
+    opacity: 1;
+    animation: scan-flow 2s linear infinite; /* Velocidad del escáner */
+}
+
+/* CLASE PARA LA PÁGINA ACTIVA (Para que se quede fijo) */
+/* Si el enlace tiene la clase 'active-nav', el efecto se mantiene constante */
+nav a.active-nav {
+    color: var(--accent-cyan) !important;
+    text-shadow: 0 0 5px rgba(0, 243, 255, 0.3);
+}
+
+nav a.active-nav::after {
+    opacity: 1;
+    background: linear-gradient( /* Usamos naranja para diferenciar la página activa */
+        90deg, 
+        transparent 0%, 
+        var(--accent-orange) 50%, 
+        transparent 100%
+    );
+    background-size: 200% auto;
+    animation: scan-flow 3s linear infinite; /* Un poco más lento para el activo */
+}
