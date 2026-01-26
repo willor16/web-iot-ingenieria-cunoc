@@ -1,6 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams(window.location.search);
     const docId = params.get('id');
+    const type = params.get('type');
+
+    // Ocultar recursos si es plantilla
+    if (type === 'template') {
+        const resourcesSection = document.getElementById('resources-section');
+        if (resourcesSection) resourcesSection.style.display = 'none';
+
+        // También ocultar del índice sidebar
+        const sidebarLinks = document.querySelectorAll('.doc-sidebar a[href="#resources-section"]');
+        sidebarLinks.forEach(link => link.parentElement.style.display = 'none');
+    }
 
     if (docId) {
         loadDocumentation(docId);

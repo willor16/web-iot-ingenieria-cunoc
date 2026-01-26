@@ -1,26 +1,74 @@
 [
   {
     "id": "TUT-01",
-    "title": "CONECTAR ESP32 A FIREBASE",
-    "desc": "Aprende a realizar la conexión segura, autenticación y envío de datos JSON en tiempo real.",
-    "youtubeId": "9QozCA2DqV0", 
-    "tags": ["ESP32", "Firebase", "C++"],
-    "level": "INTERMEDIO"
+    "title": "INTRODUCCIÓN A IOT ESP32",
+    "desc": "Configuración inicial del entorno de desarrollo y primer 'Hola Mundo' vía WiFi.",
+    "youtubeId": "9QozCA2DqV0",
+    "tags": ["ESP32", "Config", "Basico"],
+    "level": "BÁSICO"
   },
   {
     "id": "TUT-02",
-    "title": "USO DE SENSORES INDUCTIVOS",
-    "desc": "Principios de funcionamiento y cómo conectarlos a un microcontrolador usando optoacopladores.",
+    "title": "LECTURA PIN DIGITAL",
+    "desc": "Aprende a leer botones y sensores simples con eliminación de rebote (debounce).",
     "youtubeId": "fJ374R_tUiw",
-    "tags": ["Sensores", "Hardware", "Arduino"],
+    "tags": ["Sensores", "GPIO", "C++"],
     "level": "BÁSICO"
   },
   {
     "id": "TUT-03",
-    "title": "API REST CON VERCEL",
-    "desc": "Cómo crear tu propia API Serverless para recibir datos de IoT sin pagar servidores.",
+    "title": "SALIDAS PWM Y LEDS",
+    "desc": "Control de intensidad de LEDs y motores usando modulación por ancho de pulso.",
     "youtubeId": "P7d118N62_s",
+    "tags": ["PWM", "Control", "Hardware"],
+    "level": "BÁSICO"
+  },
+  {
+    "id": "TUT-04",
+    "title": "CONEXIÓN A FIREBASE REALTIME",
+    "desc": "Conexión segura y envío de datos JSON en tiempo real a Google Firebase.",
+    "youtubeId": "9QozCA2DqV0", 
+    "tags": ["Firebase", "Cloud", "ESP32"],
+    "level": "INTERMEDIO"
+  },
+   {
+    "id": "TUT-05",
+    "title": "SENSORES INDUCTIVOS INDUSTRIALES",
+    "desc": "Integración de sensores de 24V con microcontroladores usando optoacopladores.",
+    "youtubeId": "fJ374R_tUiw",
+    "tags": ["Hardware", "Industrial", "Proteus"],
+    "level": "INTERMEDIO"
+  },
+  {
+    "id": "TUT-06",
+    "title": "DASHBOARD WEB BÁSICO",
+    "desc": "Creación de una interfaz web simple con HTML/JS para visualizar datos en tiempo real.",
+    "youtubeId": "P7d118N62_s",
+    "tags": ["Web", "Frontend", "ChartJS"],
+    "level": "INTERMEDIO"
+  },
+  {
+    "id": "TUT-07",
+    "title": "API REST CON VERCEL",
+    "desc": "Despliegue de funciones Serverless para procesar datos IoT sin servidor dedicado.",
+    "youtubeId": "9QozCA2DqV0",
     "tags": ["Vercel", "NodeJS", "Backend"],
+    "level": "AVANZADO"
+  },
+  {
+    "id": "TUT-08",
+    "title": "CONTROL PID DE TEMPERATURA",
+    "desc": "Implementación de algoritmo PID discreto para control preciso de elementos calefactores.",
+    "youtubeId": "fJ374R_tUiw",
+    "tags": ["Control", "Algoritmos", "Termodinámica"],
+    "level": "AVANZADO"
+  },
+  {
+    "id": "TUT-09",
+    "title": "VISIÓN COMPUTACIONAL ESP32-CAM",
+    "desc": "Streaming de video y detección básica de objetos con microcontroladores.",
+    "youtubeId": "P7d118N62_s",
+    "tags": ["AI", "Camara", "Stream"],
     "level": "AVANZADO"
   }
 ]

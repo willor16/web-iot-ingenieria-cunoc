@@ -722,21 +722,7 @@ pre {
     position: relative;
 }
 
-.hologram-circle::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 80%;
-    height: 80%;
-    /* background: url('path/to/profile-pic-placeholder.jpg'); */
-    /* Opcional: poner foto aquí */
-    background-size: cover;
-    border-radius: 50%;
-    opacity: 0.5;
-    mix-blend-mode: luminosity;
-}
+/* .hologram-circle::after removed to allow img tag usage */
 
 /* Stats (RPG Style) */
 .tech-stats {

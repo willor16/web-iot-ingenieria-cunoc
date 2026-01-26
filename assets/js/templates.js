@@ -11,7 +11,7 @@ async function loadTemplates() {
     try {
         const response = await fetch('assets/data/templates.json');
         allTemplates = await response.json();
-        
+
         // Renderizar todo al inicio
         renderTemplates(allTemplates);
 
@@ -45,7 +45,7 @@ function renderTemplates(templates) {
     </div>
     
     <div style="display: flex; gap: 10px; margin-top: 15px;">
-        <a href="doc.html?id=${t.id}" class="download-btn" style="background: transparent; color: #fff; border-color: #555;">
+        <a href="doc.html?id=${t.id}&type=template" class="download-btn" style="background: transparent; color: #fff; border-color: #555;">
             LEER MANUAL 👁
         </a>
         
@@ -60,7 +60,7 @@ function renderTemplates(templates) {
 
 function setupFilters() {
     const buttons = document.querySelectorAll('.filter-btn');
-    
+
     buttons.forEach(btn => {
         btn.addEventListener('click', () => {
             // 1. Quitar clase active de todos
@@ -70,13 +70,13 @@ function setupFilters() {
 
             // 3. Filtrar datos
             const filterValue = btn.getAttribute('data-filter');
-            
+
             if (filterValue === 'all') {
                 renderTemplates(allTemplates);
             } else {
                 // Filtrar si el hardware o la plataforma coinciden
-                const filtered = allTemplates.filter(t => 
-                    t.hardware.includes(filterValue) || 
+                const filtered = allTemplates.filter(t =>
+                    t.hardware.includes(filterValue) ||
                     t.platform.includes(filterValue)
                 );
                 renderTemplates(filtered);
