@@ -1,19 +1,22 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Documentación Técnica | WilMechWare</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
+
 <body>
 
     <div class="top-system-bar tech-font">
         <div class="dev-info">
-            <span class="orange">DEV_ID:</span> WILMER_CHOXOM 
-            <span class="divider">|</span> 
+            <span class="orange">DEV_ID:</span> WILMER_CHOXOM
+            <span class="divider">|</span>
             <span class="cyan">DOC_VIEWER:</span> V1.0
         </div>
         <div class="sys-version">
@@ -25,11 +28,12 @@
         <div class="logo tech-font">
             MECH_ENG <span class="cyan">//</span> IOT_DEV
         </div>
-        
+
         <nav class="tech-font" style="font-size: 0.8rem;">
             <a href="index.html" style="margin-right: 15px; text-decoration: none; color: #666;">/HOME</a>
             <a href="templates.html" style="margin-right: 15px; text-decoration: none; color: #666;">/PLANTILLAS</a>
-            <a href="tutorials.html" style="text-decoration: none; color: #666;">/TUTORIALES_</a>
+            <a href="tutorials.html" style="margin-right: 15px; text-decoration: none; color: #666;">/TUTORIALES</a>
+            <a href="about.html" style="text-decoration: none; color: #666;">/SOBRE_MI_</a>
         </nav>
 
         <div class="status-panel">
@@ -39,7 +43,7 @@
     </header>
 
     <main class="doc-layout">
-        
+
         <aside class="doc-sidebar">
             <div class="tech-box">
                 <h4 class="tech-font orange">REQ_HARDWARE</h4>
@@ -47,7 +51,7 @@
                     <li>Cargando...</li>
                 </ul>
             </div>
-            
+
             <div class="tech-box" style="margin-top: 20px;">
                 <h4 class="tech-font cyan">STATUS</h4>
                 <p style="font-size: 0.8rem; color: #888;">DOCUMENTACIÓN VERIFICADA</p>
@@ -61,11 +65,48 @@
         <article class="doc-content">
             <h1 id="doc-title" class="tech-font">CARGANDO MANUAL...</h1>
             <p id="doc-intro" class="doc-intro">Por favor espere mientras recuperamos los datos del servidor.</p>
-            
+
+            <!-- RESOURCES DOWNLOAD SECTION -->
+            <div id="download-section" class="tech-box"
+                style="margin-top: 30px; border-left: 3px solid var(--accent-orange);">
+                <h4 class="tech-font orange" style="margin-bottom: 10px;">RECURSOS_DEL_TUTORIAL</h4>
+                <p style="font-size: 0.8rem; color: #666;">> DESCARGA_DE_ARCHIVOS_FUENTE</p>
+                <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
+                    <a href="#" class="download-btn" style="width: auto; flex: 1; text-transform: uppercase;">
+                        ▼ CÓDIGO ESP32/ARDUINO
+                    </a>
+                    <a href="#" class="download-btn" style="width: auto; flex: 1; text-transform: uppercase;">
+                        ▼ DIAGRAMAS (JPG)
+                    </a>
+                    <a href="#" class="download-btn" style="width: auto; flex: 1; text-transform: uppercase;">
+                        ▼ CÓDIGO WEB SOURCE
+                    </a>
+                </div>
+            </div>
+
+            <!-- USAGE INSTRUCTIONS -->
+            <div id="usage-instructions" style="margin-top: 40px;">
+                <h4 class="tech-font cyan" style="margin-bottom: 15px;">INSTRUCCIONES_DE_USO</h4>
+                <p style="color: #888; margin-bottom: 15px; font-size: 0.9rem;">
+                    > COPIAR_COMANDOS_DE_CONFIGURACIÓN [TERMINAL / FIREBASE]
+                </p>
+                <pre style="border: 1px dashed var(--accent-cyan); background: rgba(0, 243, 255, 0.05);"><code>// Ejemplo de comandos de inicialización
+git clone https://github.com/tu-repositorio/proyecto-iot.git
+cd proyecto-iot
+npm install
+
+// Configuración de Credenciales
+const firebaseConfig = {
+  apiKey: "TU_API_KEY",
+  authDomain: "TU_PROYECTO.firebaseapp.com",
+  projectId: "TU_PROYECTO"
+};</code></pre>
+            </div>
+
             <div class="divider-line"></div>
 
             <div id="steps-container">
-                </div>
+            </div>
 
         </article>
 
@@ -73,10 +114,12 @@
 
     <footer>
         <div class="footer-content tech-font">
-            <p class="copyright">© 2024 WILMECHWARE // DOCUMENTATION SYSTEM</p>
+            <p class="copyright">© 2026 WILMECHWARE // DOCUMENTATION SYSTEM</p>
         </div>
     </footer>
 
     <script src="assets/js/doc-loader.js"></script>
+    <script src="assets/js/mobile-menu.js"></script>
 </body>
+
 </html>
