@@ -730,7 +730,7 @@ pre {
     transform: translate(-50%, -50%);
     width: 80%;
     height: 80%;
-    background: url('path/to/profile-pic-placeholder.jpg');
+    /* background: url('path/to/profile-pic-placeholder.jpg'); */
     /* Opcional: poner foto aquí */
     background-size: cover;
     border-radius: 50%;

@@ -10,19 +10,20 @@ async function loadPortfolio() {
         const response = await fetch('assets/data/projects.json');
         const projects = await response.json();
 
-        grid.innerHTML = ''; // Limpiar loader
+        if (grid) {
+            grid.innerHTML = ''; // Limpiar loader
 
-        projects.forEach(project => {
-            // Crear el HTML de cada tarjeta
-            const card = document.createElement('a');
-            card.href = project.url;
-            card.target = "_blank"; // Abrir en nueva pestaña
-            card.className = "card";
+            projects.forEach(project => {
+                // Crear el HTML de cada tarjeta
+                const card = document.createElement('a');
+                card.href = project.url;
+                card.target = "_blank"; // Abrir en nueva pestaña
+                card.className = "card";
 
-            // Generar etiquetas HTML
-            const tagsHtml = project.tech.map(t => `<span class="tag">${t}</span>`).join('');
+                // Generar etiquetas HTML
+                const tagsHtml = project.tech.map(t => `<span class="tag">${t}</span>`).join('');
 
-            card.innerHTML = `
+                card.innerHTML = `
                 <div class="card-header tech-font">
                     <span>ID: ${project.id}</span>
                     <span>${project.status} ●</span>
@@ -33,9 +34,11 @@ async function loadPortfolio() {
                     ${tagsHtml}
                 </div>
             `;
-            
-            grid.appendChild(card);
-        });
+
+                grid.appendChild(card);
+            });
+        }
+
 
     } catch (error) {
         console.error("Error cargando proyectos:", error);

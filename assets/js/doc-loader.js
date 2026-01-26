@@ -13,7 +13,7 @@ async function loadDocumentation(id) {
     try {
         const response = await fetch('assets/data/docs.json');
         const docs = await response.json();
-        
+
         const currentDoc = docs.find(d => d.id === id);
 
         if (currentDoc) {
@@ -33,9 +33,11 @@ function renderDoc(doc) {
     container.innerHTML = '';
 
     // --- BLOQUE MODIFICADO: INYECTOR DE VIDEO YOUTUBE ---
-    if (doc.youtubeId) {
-        const videoHTML = `
-            <div class="video-container" style="margin-bottom: 40px; border: 1px solid var(--accent-orange);">
+    // Limpiamos el contenedor de video antes de insertar
+    const videoContainer = document.getElementById('video-container');
+    if (doc.youtubeId && videoContainer) {
+        videoContainer.innerHTML = `
+            <div class="video-container" style="border: 1px solid var(--accent-orange);">
                 <iframe width="100%" height="400" 
                     src="https://www.youtube.com/embed/${doc.youtubeId}" 
                     title="YouTube video player" frameborder="0" 
@@ -44,7 +46,6 @@ function renderDoc(doc) {
                 </iframe>
             </div>
         `;
-        container.innerHTML += videoHTML;
     }
     // ----------------------------------------------------
 
@@ -53,13 +54,13 @@ function renderDoc(doc) {
 
     const reqList = document.getElementById('req-list');
     reqList.innerHTML = '';
-    if(doc.requirements) {
+    if (doc.requirements) {
         doc.requirements.forEach(req => {
             reqList.innerHTML += `<li>${req}</li>`;
         });
     }
 
-    if(doc.steps) {
+    if (doc.steps) {
         doc.steps.forEach(step => {
             const codeBlock = step.code ? `<pre><code>${step.code}</code></pre>` : '';
             const stepHTML = `

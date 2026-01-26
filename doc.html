@@ -46,29 +46,51 @@
 
         <aside class="doc-sidebar">
             <div class="tech-box">
-                <h4 class="tech-font orange">REQ_HARDWARE</h4>
+                <h4 class="tech-font orange">ÍNDICE</h4>
+                <ul class="tech-list" style="margin-bottom: 0;">
+                    <li style="border:none; padding:0;"><a href="#video-section" class="back-btn"
+                            style="margin:0; display:block;">> VIDEO_TUTORIAL</a></li>
+                    <li style="border:none; padding:0;"><a href="#summary-section" class="back-btn"
+                            style="margin:0; display:block;">> RESUMEN</a></li>
+                    <li style="border:none; padding:0;"><a href="#resources-section" class="back-btn"
+                            style="margin:0; display:block;">> RECURSOS</a></li>
+                    <li style="border:none; padding:0;"><a href="#instructions-section" class="back-btn"
+                            style="margin:0; display:block;">> INSTRUCCIONES</a></li>
+                </ul>
+            </div>
+
+            <div class="tech-box">
+                <h4 class="tech-font cyan">REQ_HARDWARE</h4>
                 <ul id="req-list" class="tech-list">
                     <li>Cargando...</li>
                 </ul>
             </div>
 
-            <div class="tech-box" style="margin-top: 20px;">
-                <h4 class="tech-font cyan">STATUS</h4>
-                <p style="font-size: 0.8rem; color: #888;">DOCUMENTACIÓN VERIFICADA</p>
-            </div>
-
-            <a href="templates.html" class="back-btn tech-font">
-                ← VOLVER AL CATÁLOGO
+            <a href="tutorials.html" class="back-btn tech-font">
+                ← VOLVER A TUTORIALES
             </a>
         </aside>
 
         <article class="doc-content">
-            <h1 id="doc-title" class="tech-font">CARGANDO MANUAL...</h1>
-            <p id="doc-intro" class="doc-intro">Por favor espere mientras recuperamos los datos del servidor.</p>
+            <!-- 1. VIDEO PLAYER (TOP) -->
+            <div id="video-section">
+                <h1 id="doc-title" class="tech-font">CARGANDO MANUAL...</h1>
+                <div id="video-container" style="margin-bottom: 30px;">
+                    <!-- Video iframe will be injected here -->
+                </div>
+            </div>
 
-            <!-- RESOURCES DOWNLOAD SECTION -->
-            <div id="download-section" class="tech-box"
-                style="margin-top: 30px; border-left: 3px solid var(--accent-orange);">
+            <!-- 2. SUMMARY / INTRO -->
+            <div id="summary-section" style="margin-bottom: 40px;">
+                <h3 class="step-title" style="font-size: 1rem; color: #888;">// RESUMEN</h3>
+                <p id="doc-intro" class="doc-intro">Por favor espere mientras recuperamos los datos del servidor.</p>
+            </div>
+
+            <div class="divider-line"></div>
+
+            <!-- 3. RESOURCES DOWNLOAD SECTION -->
+            <div id="resources-section" class="tech-box"
+                style="margin-bottom: 40px; border-left: 3px solid var(--accent-orange);">
                 <h4 class="tech-font orange" style="margin-bottom: 10px;">RECURSOS_DEL_TUTORIAL</h4>
                 <p style="font-size: 0.8rem; color: #666;">> DESCARGA_DE_ARCHIVOS_FUENTE</p>
                 <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
@@ -81,16 +103,26 @@
                     <a href="#" class="download-btn" style="width: auto; flex: 1; text-transform: uppercase;">
                         ▼ CÓDIGO WEB SOURCE
                     </a>
+                    <a href="#" class="download-btn"
+                        style="width: auto; flex: 1; text-transform: uppercase; border-color: var(--accent-cyan); color: var(--accent-cyan);">
+                        ▼ DISEÑO 3D (STL)
+                    </a>
                 </div>
             </div>
 
-            <!-- USAGE INSTRUCTIONS -->
-            <div id="usage-instructions" style="margin-top: 40px;">
-                <h4 class="tech-font cyan" style="margin-bottom: 15px;">INSTRUCCIONES_DE_USO</h4>
-                <p style="color: #888; margin-bottom: 15px; font-size: 0.9rem;">
-                    > COPIAR_COMANDOS_DE_CONFIGURACIÓN [TERMINAL / FIREBASE]
-                </p>
-                <pre style="border: 1px dashed var(--accent-cyan); background: rgba(0, 243, 255, 0.05);"><code>// Ejemplo de comandos de inicialización
+            <!-- 4. INSTRUCTIONS / COMMANDS -->
+            <div id="instructions-section">
+                <h4 class="tech-font cyan" style="margin-bottom: 20px;">INSTRUCCIONES_DE_USO</h4>
+
+                <div id="steps-container">
+                    <!-- Steps and code blocks injected here -->
+                </div>
+
+                <div id="usage-example" style="margin-top: 40px;">
+                    <p style="color: #888; margin-bottom: 15px; font-size: 0.9rem;">
+                        > COPIAR_COMANDOS_DE_CONFIGURACIÓN [TERMINAL / FIREBASE]
+                    </p>
+                    <pre style="border: 1px dashed var(--accent-cyan); background: rgba(0, 243, 255, 0.05);"><code>// Ejemplo de comandos de inicialización
 git clone https://github.com/tu-repositorio/proyecto-iot.git
 cd proyecto-iot
 npm install
@@ -101,11 +133,7 @@ const firebaseConfig = {
   authDomain: "TU_PROYECTO.firebaseapp.com",
   projectId: "TU_PROYECTO"
 };</code></pre>
-            </div>
-
-            <div class="divider-line"></div>
-
-            <div id="steps-container">
+                </div>
             </div>
 
         </article>
