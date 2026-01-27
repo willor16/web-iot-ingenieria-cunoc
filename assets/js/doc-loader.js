@@ -49,10 +49,10 @@ function renderDoc(doc) {
     if (doc.youtubeId && videoContainer) {
         videoContainer.innerHTML = `
             <div class="video-container" style="border: 1px solid var(--accent-orange);">
-                <iframe width="100%" height="400" 
-                    src="https://www.youtube.com/embed/${doc.youtubeId}" 
-                    title="YouTube video player" frameborder="0" 
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                <iframe
+                    src="https://www.youtube.com/embed/${doc.youtubeId}"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowfullscreen>
                 </iframe>
             </div>
@@ -67,19 +67,19 @@ function renderDoc(doc) {
     reqList.innerHTML = '';
     if (doc.requirements) {
         doc.requirements.forEach(req => {
-            reqList.innerHTML += `<li>${req}</li>`;
+            reqList.innerHTML += `< li > ${req}</li > `;
         });
     }
 
     if (doc.steps) {
         doc.steps.forEach(step => {
-            const codeBlock = step.code ? `<pre><code>${step.code}</code></pre>` : '';
+            const codeBlock = step.code ? `< pre > <code>${step.code}</code></pre > ` : '';
             const stepHTML = `
-                <div class="step-block">
+            < div class="step-block" >
                     <h3 class="step-title">${step.stepTitle}</h3>
                     <p class="step-text">${step.content}</p>
                     ${codeBlock}
-                </div>
+                </div >
             `;
             container.innerHTML += stepHTML;
         });
