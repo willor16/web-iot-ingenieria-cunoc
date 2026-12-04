@@ -1,0 +1,403 @@
+/* --- SOBRE MÍ --- */
+.profile-hero {
+  border-bottom: 1px solid var(--grid-line);
+}
+
+.bio-terminal {
+  max-width: 620px;
+  margin-top: 20px;
+  background: rgba(0, 0, 0, 0.85);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--accent-orange);
+  font-family: var(--font-tech);
+  font-size: clamp(0.8rem, 0.75rem + 0.25vw, 0.9rem);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.bio-terminal__bar {
+  display: flex;
+  gap: 6px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: #0c0c0c;
+}
+
+.bio-terminal__bar span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #333;
+}
+
+.bio-terminal__bar span:first-child {
+  background: #ff5f57;
+}
+
+.bio-terminal__bar span:nth-child(2) {
+  background: #febc2e;
+}
+
+.bio-terminal__bar span:nth-child(3) {
+  background: #28c840;
+}
+
+.bio-terminal > p,
+.bio-terminal .response {
+  padding: 0 20px;
+}
+
+.bio-terminal > p {
+  padding-top: 18px;
+}
+
+.prompt {
+  color: #4dc4ff;
+}
+
+.response {
+  padding-bottom: 20px !important;
+  margin-top: 10px;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+.js .response li {
+  opacity: 0;
+  transform: translateX(-8px);
+  transition:
+    opacity 0.4s var(--ease-out),
+    transform 0.4s var(--ease-out);
+}
+
+.js .response li.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.content-grid-2col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 5vw, 60px);
+  align-items: center;
+}
+
+.lore-text {
+  font-size: var(--fs-lg);
+  line-height: 1.75;
+  margin-bottom: 20px;
+  color: var(--text-dim);
+}
+
+/* Holograma */
+.hologram-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(24px, 5vw, 48px);
+  background: radial-gradient(circle at center, rgba(var(--accent-cyan-rgb), 0.1) 0%, transparent 70%);
+  border: 1px dashed rgba(var(--accent-cyan-rgb), 0.25);
+}
+
+.hologram-container::before,
+.hologram-container::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--accent-orange);
+}
+
+.hologram-container::before {
+  top: -1px;
+  left: -1px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.hologram-container::after {
+  bottom: -1px;
+  right: -1px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.hologram-circle {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(130px, 30vw, 170px);
+  aspect-ratio: 1;
+  margin-bottom: 30px;
+  border: 2px solid var(--accent-cyan);
+  border-radius: 50%;
+  background: #000;
+  box-shadow:
+    0 0 20px var(--accent-cyan),
+    inset 0 0 20px var(--accent-cyan);
+  overflow: hidden;
+}
+
+/* Anillo exterior girando */
+.hologram-circle::before {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  border: 1px dashed rgba(var(--accent-cyan-rgb), 0.5);
+  animation: spin 20s linear infinite;
+}
+
+.hologram-circle img {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+  filter: grayscale(100%) contrast(1.2);
+  transition: filter 0.6s var(--ease-out);
+}
+
+.hologram-container:hover .hologram-circle img {
+  filter: grayscale(0) contrast(1.05);
+}
+
+.hologram-circle__fallback {
+  grid-area: 1 / 1;
+  display: none;
+  font-size: 2.6rem;
+  color: var(--accent-cyan);
+  text-shadow: 0 0 14px var(--accent-cyan);
+}
+
+.hologram-circle.is-fallback img {
+  display: none;
+}
+
+.hologram-circle.is-fallback .hologram-circle__fallback {
+  display: block;
+}
+
+/* Barrido del escáner sobre la foto */
+.hologram-circle__scan {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(var(--accent-cyan-rgb), 0.35) 48%,
+    var(--accent-cyan) 50%,
+    transparent 52%
+  );
+  background-size: 100% 220%;
+  animation: photo-scan 3.5s var(--ease-in-out) infinite;
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+@keyframes photo-scan {
+  0% {
+    background-position: 0 100%;
+  }
+  100% {
+    background-position: 0 -20%;
+  }
+}
+
+/* Stats (estilo RPG) */
+.tech-stats {
+  width: 100%;
+  max-width: 320px;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: var(--fs-sm);
+}
+
+.stat-row > span {
+  width: 32px;
+  color: var(--accent-orange);
+}
+
+.stat-row b {
+  width: 24px;
+  text-align: right;
+  font-weight: 400;
+  color: var(--text-dim);
+  font-variant-numeric: tabular-nums;
+}
+
+.stat-row .bar {
+  flex-grow: 1;
+  height: 6px;
+  background: var(--line);
+  overflow: hidden;
+}
+
+.stat-row .fill {
+  height: 100%;
+  width: var(--value);
+  background: var(--accent-cyan);
+  box-shadow: 0 0 6px var(--accent-cyan);
+  transform-origin: left;
+  transition: transform 1.2s var(--ease-out);
+}
+
+.js .tech-stats:not(.is-visible) .fill {
+  transform: scaleX(0);
+}
+
+.tech-stats .stat-row:nth-child(2) .fill {
+  transition-delay: 0.15s;
+}
+
+.tech-stats .stat-row:nth-child(3) .fill {
+  transition-delay: 0.3s;
+}
+
+/* Tech Stack */
+.skill-card h3 {
+  font-size: 1.2rem;
+}
+
+.skill-card > p {
+  font-size: var(--fs-sm);
+  margin-bottom: 0;
+}
+
+.skill-list {
+  margin-top: 15px;
+}
+
+.skill-list li {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.75rem;
+  color: var(--text-dim);
+}
+
+.skill-list li > span {
+  text-align: right;
+}
+
+.skill-list li:last-child {
+  border-bottom: none;
+}
+
+/* Barra de nivel en el borde inferior del ítem */
+.skill-list li[style*='--value']::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 1px;
+  width: var(--value);
+  background: linear-gradient(90deg, var(--accent-cyan), transparent);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1s var(--ease-out) 0.3s;
+}
+
+.skill-card.is-visible .skill-list li::after,
+html:not(.js) .skill-list li::after {
+  transform: scaleX(1);
+}
+
+/* Timeline / System Logs */
+.system-logs {
+  --progress: 0;
+  position: relative;
+  padding-left: 30px;
+  border-left: 2px solid var(--line);
+}
+
+/* Línea que se dibuja con el scroll */
+.system-logs::before {
+  content: '';
+  position: absolute;
+  left: -2px;
+  top: 0;
+  width: 2px;
+  height: 100%;
+  background: linear-gradient(to bottom, var(--accent-cyan), var(--accent-orange));
+  box-shadow: 0 0 8px var(--accent-cyan);
+  transform: scaleY(var(--progress));
+  transform-origin: top;
+}
+
+.log-group-title {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  margin: 30px 0 20px -38px;
+  padding: 5px 10px;
+  font-size: clamp(0.8rem, 0.75rem + 0.3vw, 1rem);
+  color: var(--c);
+  background: var(--bg-color);
+  border: 1px solid var(--line-strong);
+  overflow-wrap: anywhere;
+}
+
+.log-group:first-child .log-group-title {
+  margin-top: 0;
+}
+
+.log-entry {
+  position: relative;
+  margin-bottom: 36px;
+}
+
+.log-entry::before {
+  content: '';
+  position: absolute;
+  left: -37px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border: 2px solid var(--text-mute);
+  border-radius: 50%;
+  transition:
+    border-color var(--dur),
+    background var(--dur),
+    box-shadow var(--dur);
+}
+
+.log-entry.is-lit::before,
+.log-entry:hover::before {
+  border-color: var(--c, var(--accent-orange));
+  background: var(--c, var(--accent-orange));
+  box-shadow: 0 0 10px var(--c, var(--accent-orange));
+}
+
+.log-entry h4 {
+  color: #fff;
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.log-entry p {
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+@media (max-width: 860px) {
+  .content-grid-2col {
+    grid-template-columns: 1fr;
+  }
+
+  .hologram-container {
+    order: -1;
+  }
+}
