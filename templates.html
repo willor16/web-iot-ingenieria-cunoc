@@ -1,90 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <!-- @include head title="Catálogo de Plantillas | WilMechWare" description="Plantillas de código y esquemas para ESP32, Firebase y Vercel listas para descargar." -->
+    <script type="module" src="/src/js/pages/templates.js"></script>
+  </head>
+  <body data-page="templates">
+    <!-- @include header active="templates" unitKey="SECTION" unitVal="TEMPLATES_DB" sys="RESOURCE_CENTER" -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Catálogo de Recursos | WilMechWare</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
+    <main id="main">
+      <section class="hero hero--page hero--cyan container">
+        <p class="hero__kicker tech-font cyan" data-typewriter>&gt; ACCEDIENDO_A_TEMPLATES_DB...</p>
+        <h1 class="hero__title">
+          <span data-scramble>REPOSITORIO DE</span><br /><span data-scramble>CÓDIGO &amp; ESQUEMAS</span>
+        </h1>
+        <p class="hero__sub tech-font" data-reveal style="--i: 2">&gt; SELECCIONA_MODULO_PARA_DESCARGAR</p>
+      </section>
 
-<body>
-
-    <div class="top-system-bar tech-font">
-        <div class="dev-info">
-            <span class="orange">DEV_ID:</span> WILMER_CHOXOM
-            <span class="divider">|</span>
-            <span class="cyan">SECTION:</span> TEMPLATES_DB
+      <section class="section section--tight container" aria-label="Catálogo de plantillas">
+        <div class="filter-bar tech-font" data-reveal>
+          <span class="filter-bar__label" id="filter-label">FILTRAR_POR:</span>
+          <div class="filter-bar__buttons" role="group" aria-labelledby="filter-label">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+              ALL_SYSTEMS
+            </button>
+            <button class="filter-btn" type="button" data-filter="ESP32" aria-pressed="false">ESP32</button>
+            <button class="filter-btn" type="button" data-filter="Firebase" aria-pressed="false">
+              FIREBASE
+            </button>
+            <button class="filter-btn" type="button" data-filter="Vercel" aria-pressed="false">VERCEL</button>
+          </div>
+          <span class="filter-bar__count" data-filter-count aria-live="polite"></span>
         </div>
-        <div class="sys-version">
-            RESOURCE_CENTER <span class="blink">_</span>
-        </div>
-    </div>
-
-    <header>
-        <div class="logo tech-font">
-            MECH_ENG <span class="cyan">//</span> IOT_DEV
-        </div>
-
-        <nav class="tech-font" style="font-size: 0.8rem;">
-            <a href="index.html" style="margin-right: 15px; text-decoration: none; color: #666;">/HOME</a>
-            <a href="templates.html" class="active-nav"
-                style="margin-right: 15px; text-decoration: none;">/PLANTILLAS</a>
-            <a href="tutorials.html" style="margin-right: 15px; text-decoration: none; color: #666;">/TUTORIALES</a>
-            <a href="about.html" style="text-decoration: none; color: #666;">/SOBRE_MI_</a>
-        </nav>
-
-        <div class="status-panel">
-            <span class="tech-font" style="font-size: 0.7rem; margin-right: 10px;">SYSTEM_READY</span>
-            <span class="status-indicator"></span>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero" style="padding-bottom: 20px;">
-            <h1 style="font-size: 2.5rem; border-left: 3px solid var(--accent-cyan);">
-                REPOSITORIO DE<br>CÓDIGO & ESQUEMAS
-            </h1>
-            <p class="tech-font" style="color: #666; margin-top: 10px;">
-                > SELECCIONA_MODULO_PARA_DESCARGAR
-            </p>
-        </section>
-
-        <section class="projects-section" style="padding-top: 0;">
-            <div class="filter-bar tech-font">
-                <span style="color: var(--accent-orange); margin-right: 15px;">FILTRAR_POR:</span>
-                <button class="filter-btn active" data-filter="all">ALL_SYSTEMS</button>
-                <button class="filter-btn" data-filter="ESP32">ESP32</button>
-                <button class="filter-btn" data-filter="Firebase">FIREBASE</button>
-                <button class="filter-btn" data-filter="Vercel">VERCEL</button>
-            </div>
-
-            <div id="templates-grid-container" class="grid">
-                <p class="tech-font" style="color: #666;">BUSCANDO ARCHIVOS...</p>
-            </div>
-        </section>
+        <div id="templates-grid" class="grid"></div>
+      </section>
     </main>
 
-    <footer>
-        <div class="footer-content tech-font">
-            <p class="dev-credit">
-                DESARROLLADO POR <span class="orange">WILMER CHOXOM</span>
-            </p>
-            <p class="uni-credit">
-                ESTUDIANTE ING. MECÁNICA <span class="cyan">@ USAC CUNOC</span>
-            </p>
-            <div class="tech-stack-mini">
-                FRONTEND • BACKEND • IOT • AUTOMATION
-            </div>
-            <p class="copyright">© 2026 WILMECHWARE // GUATEMALA</p>
-        </div>
-    </footer>
-
-    <script src="assets/js/templates.js"></script>
-    <script src="assets/js/mobile-menu.js"></script>
-</body>
-
+    <!-- @include footer -->
+  </body>
 </html>
