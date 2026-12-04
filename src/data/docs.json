@@ -9,20 +9,17 @@
       {
         "stepTitle": "1. Configuración de la Base de Datos (Firebase)",
         "content": "Ingresa a la consola de Firebase, crea un proyecto nuevo y selecciona 'Realtime Database'. Es crucial configurar las reglas en modo prueba para iniciar.",
-        "code": "{\n  \"rules\": {\n    \".read\": true,\n    \".write\": true\n  }\n}",
-        "image": null
+        "code": "{\n  \"rules\": {\n    \".read\": true,\n    \".write\": true\n  }\n}"
       },
       {
         "stepTitle": "2. Diagrama de Conexión",
         "content": "Conecta el pin de datos del DHT11 al GPIO 4 del ESP32. Asegúrate de usar una resistencia Pull-Up si tu módulo no la tiene.",
-        "code": null,
-        "image": null
+        "code": null
       },
       {
         "stepTitle": "3. Código del Microcontrolador",
         "content": "Carga el siguiente código usando PlatformIO o Arduino IDE. Recuerda cambiar el SSID y PASSWORD.",
-        "code": "#include <WiFi.h>\n#include <FirebaseESP32.h>\n\nvoid setup() {\n  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);\n}",
-        "image": null
+        "code": "#include <WiFi.h>\n#include <FirebaseESP32.h>\n\nvoid setup() {\n  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);\n}"
       }
     ]
   },
@@ -38,6 +35,24 @@
         "stepTitle": "Resumen de la lección",
         "content": "En este video cubrimos la creación de secretos en Firebase y el uso de la librería oficial de Mobizt.",
         "code": null
+      }
+    ],
+    "resources": [
+      {
+        "label": "CÓDIGO ESP32/ARDUINO",
+        "url": ""
+      },
+      {
+        "label": "DIAGRAMAS (JPG)",
+        "url": ""
+      },
+      {
+        "label": "CÓDIGO WEB SOURCE",
+        "url": ""
+      },
+      {
+        "label": "DISEÑO 3D (STL)",
+        "url": ""
       }
     ]
   }

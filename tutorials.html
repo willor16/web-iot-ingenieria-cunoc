@@ -1,86 +1,42 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <!-- @include head title="Academia & Tutoriales | WilMechWare" description="Tutoriales en video de IoT, ESP32, Firebase, control PID y desarrollo web para ingeniería." -->
+    <script type="module" src="/src/js/pages/tutorials.js"></script>
+  </head>
+  <body data-page="tutorials">
+    <!-- @include header active="tutorials" unitVal="ACADEMY_MODE" sys="KNOWLEDGE_BASE" status="REC" statusMode="is-rec" footerTag="ACADEMY" -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Academia & Tutoriales | WilMechWare</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
+    <main id="main">
+      <section class="hero hero--page hero--orange container">
+        <p class="hero__kicker tech-font orange" data-typewriter>&gt; CARGANDO_MODULOS_DE_VIDEO...</p>
+        <h1 class="hero__title">
+          <span data-scramble>CENTRO DE</span><br /><span data-scramble>ENTRENAMIENTO</span>
+        </h1>
+        <p class="hero__sub tech-font" data-reveal style="--i: 2">&gt; SELECCIONA_UN_MODULO_DE_VIDEO</p>
+      </section>
 
-<body>
-
-    <div class="top-system-bar tech-font">
-        <div class="dev-info">
-            <span class="orange">DEV_ID:</span> WILMER_CHOXOM
-            <span class="divider">|</span>
-            <span class="cyan">UNIT:</span> ACADEMY_MODE
+      <section class="section section--tight container" aria-label="Lista de tutoriales">
+        <div class="filter-bar filter-bar--orange tech-font" data-reveal>
+          <span class="filter-bar__label" id="filter-label">NIVEL:</span>
+          <div class="filter-bar__buttons" role="group" aria-labelledby="filter-label">
+            <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">
+              TODOS
+            </button>
+            <button class="filter-btn" type="button" data-filter="BÁSICO" aria-pressed="false">BÁSICO</button>
+            <button class="filter-btn" type="button" data-filter="INTERMEDIO" aria-pressed="false">
+              INTERMEDIO
+            </button>
+            <button class="filter-btn" type="button" data-filter="AVANZADO" aria-pressed="false">
+              AVANZADO
+            </button>
+          </div>
+          <span class="filter-bar__count" data-filter-count aria-live="polite"></span>
         </div>
-        <div class="sys-version">KNOWLEDGE_BASE <span class="blink">_</span></div>
-    </div>
-
-    <header>
-        <div class="logo tech-font">MECH_ENG <span class="cyan">//</span> IOT_DEV</div>
-
-        <nav class="tech-font" style="font-size: 0.8rem;">
-            <a href="index.html" style="margin-right: 15px; text-decoration: none; color: #666;">/HOME</a>
-            <a href="templates.html" style="margin-right: 15px; text-decoration: none; color: #666;">/PLANTILLAS</a>
-            <a href="tutorials.html" class="active-nav"
-                style="margin-right: 15px; text-decoration: none;">/TUTORIALES</a>
-            <a href="about.html" style="text-decoration: none; color: #666;">/SOBRE_MI_</a>
-        </nav>
-
-        <div class="status-panel">
-            <span class="tech-font">REC</span>
-            <span class="status-indicator" style="background: red; box-shadow: 0 0 10px red;"></span>
-        </div>
-    </header>
-
-    <main>
-        <section class="hero" style="padding-bottom: 20px;">
-            <h1 style="font-size: 2.5rem; border-left: 3px solid var(--accent-orange);">
-                CENTRO DE<br>ENTRENAMIENTO
-            </h1>
-            <p class="tech-font" style="color: #666; margin-top: 10px;">
-                > SELECCIONA_UN_MODULO_DE_VIDEO
-            </p>
-        </section>
-
-        <section class="projects-section" style="padding-top: 0;">
-            <div class="filter-bar tech-font" style="border-color: var(--accent-orange);">
-                <span style="color: var(--accent-orange); margin-right: 15px;">NIVEL:</span>
-                <button class="filter-btn active" data-filter="all">TODOS</button>
-                <button class="filter-btn" data-filter="BÁSICO">BÁSICO</button>
-                <button class="filter-btn" data-filter="INTERMEDIO">INTERMEDIO</button>
-                <button class="filter-btn" data-filter="AVANZADO">AVANZADO</button>
-            </div>
-
-            <div id="tutorials-grid" class="grid">
-                <p class="tech-font" style="color: #666;">CARGANDO VIDEOS...</p>
-            </div>
-        </section>
+        <div id="tutorials-grid" class="grid"></div>
+      </section>
     </main>
 
-    <footer>
-        <div class="footer-content tech-font">
-            <p class="dev-credit">
-                DESARROLLADO POR <span class="orange">WILMER CHOXOM</span>
-            </p>
-            <p class="uni-credit">
-                ESTUDIANTE ING. MECÁNICA <span class="cyan">@ USAC CUNOC</span>
-            </p>
-            <div class="tech-stack-mini">
-                FRONTEND • BACKEND • IOT • AUTOMATION
-            </div>
-            <p class="copyright">© 2026 WILMECHWARE // ACADEMY</p>
-        </div>
-    </footer>
-
-    <script src="assets/js/tutorials.js"></script>
-    <script src="assets/js/mobile-menu.js"></script>
-</body>
-
+    <!-- @include footer -->
+  </body>
 </html>

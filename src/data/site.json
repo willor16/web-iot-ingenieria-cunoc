@@ -1,0 +1,12 @@
+{
+  "name": "Wilmer Choxom",
+  "brand": "WILMECHWARE",
+  "email": "",
+  "social": [
+    { "label": "LINKEDIN", "icon": "↗", "url": "" },
+    { "label": "GITHUB", "icon": "</>", "url": "https://github.com/willor16" },
+    { "label": "INSTAGRAM", "icon": "@", "url": "" },
+    { "label": "YOUTUBE", "icon": "▶", "url": "" },
+    { "label": "TIKTOK", "icon": "♪", "url": "" }
+  ]
+}

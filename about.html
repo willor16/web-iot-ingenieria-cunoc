@@ -1,296 +1,183 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <!-- @include head title="Perfil del Desarrollador | Wilmer Choxom" description="Wilmer Choxom: estudiante de Ingeniería Mecánica en USAC CUNOC y desarrollador IoT & Full Stack." -->
+    <script type="module" src="/src/js/pages/about.js"></script>
+  </head>
+  <body data-page="about">
+    <!-- @include header active="about" sys="USER_PROFILE_LOADED" status="BIO_ONLINE" -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perfil del Desarrollador | Wilmer Choxom</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-
-<body>
-
-    <div class="top-system-bar tech-font">
-        <div class="dev-info">
-            <span class="orange">DEV_ID:</span> WILMER_CHOXOM
-            <span class="divider">|</span>
-            <span class="cyan">UNIT:</span> USAC_CUNOC
+    <main id="main">
+      <section class="hero hero--page profile-hero container">
+        <p class="hero__kicker tech-font cyan" data-typewriter>&gt; ACCEDIENDO_DATOS_PERSONALES...</p>
+        <h1 class="hero__title">
+          <span data-scramble>PERFIL_DEL_</span><br />
+          <span class="orange" data-scramble>DESARROLLADOR</span>
+        </h1>
+        <div class="bio-terminal" data-reveal style="--i: 2">
+          <div class="bio-terminal__bar" aria-hidden="true"><span></span><span></span><span></span></div>
+          <p><span class="prompt">user@system:~$</span> <span data-type-cmd>whoami</span></p>
+          <ul class="response" data-terminal-lines>
+            <li>&gt; Wilmer Choxom</li>
+            <li>&gt; Estudiante de Ingeniería Mecánica @ USAC</li>
+            <li>&gt; Desarrollador IoT &amp; Full Stack Web</li>
+            <li>&gt; Entusiasta de la automatización y robótica</li>
+          </ul>
         </div>
-        <div class="sys-version">
-            USER_PROFILE_LOADED <span class="blink">_</span>
+      </section>
+
+      <section class="section container" aria-labelledby="origin-title">
+        <div class="content-grid-2col">
+          <div class="text-block" data-reveal>
+            <h2 id="origin-title" class="section-title tech-font">
+              <span>[01]</span> <span data-scramble>ORIGIN_STORY</span>
+            </h2>
+            <p class="lore-text">
+              La ingeniería mecánica me enseñó cómo funciona el mundo físico, pero la programación me dio el
+              poder para controlarlo. Mi pasión reside en la intersección entre el hardware y el software:
+              desde diseñar mecanismos complejos hasta programar la lógica que les da vida impulsada por la
+              nube.
+            </p>
+            <p class="lore-text">
+              Actualmente enfocado en desarrollar soluciones de
+              <span class="cyan">Internet de las Cosas (IoT)</span> accesibles y potentes, utilizando
+              tecnologías web modernas para crear interfaces de control humano-máquina intuitivas.
+            </p>
+          </div>
+
+          <div class="hologram-container" data-reveal style="--i: 1">
+            <div class="hologram-circle">
+              <span class="hologram-circle__scan" aria-hidden="true"></span>
+              <img
+                src="/images/profile.jpg"
+                alt="Foto de Wilmer Choxom"
+                width="300"
+                height="300"
+                loading="lazy"
+                data-fallback
+              />
+              <span class="hologram-circle__fallback tech-font" aria-hidden="true">WC</span>
+            </div>
+
+            <div class="tech-stats tech-font">
+              <div class="stat-row">
+                <span>INT</span>
+                <div class="bar"><div class="fill" style="--value: 90%"></div></div>
+                <b>90</b>
+              </div>
+              <div class="stat-row">
+                <span>DEX</span>
+                <div class="bar"><div class="fill" style="--value: 75%"></div></div>
+                <b>75</b>
+              </div>
+              <div class="stat-row">
+                <span>CRE</span>
+                <div class="bar"><div class="fill" style="--value: 85%"></div></div>
+                <b>85</b>
+              </div>
+            </div>
+          </div>
         </div>
-    </div>
+      </section>
 
-    <header>
-        <div class="logo tech-font">
-            MECH_ENG <span class="cyan">//</span> IOT_DEV
+      <section class="section container" aria-labelledby="stack-title">
+        <h2 id="stack-title" class="section-title tech-font" data-reveal>
+          <span>[02]</span> <span data-scramble>TECH_STACK_MATRIX</span>
+        </h2>
+
+        <div class="grid grid--skills" data-reveal-group>
+          <article class="card skill-card">
+            <div class="card-header tech-font"><span>CORE_DISCIPLINE</span><span>[LVL_MAX]</span></div>
+            <h3>INGENIERÍA MECÁNICA</h3>
+            <p>Licenciatura en Ingeniería Mecánica</p>
+            <ul class="skill-list tech-font">
+              <li>Diseño <span class="cyan">Elementos, GD&amp;T, Mecanismos</span></li>
+              <li>Análisis <span class="cyan">Esfuerzos, Fatiga, Fallas</span></li>
+              <li>Térmico <span class="cyan">Climatización, Termo</span></li>
+              <li>Fluidos <span class="cyan">Hidráulica, Mecánica de Fluidos</span></li>
+              <li>Materiales <span class="cyan">Metalurgia, Manufactura</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-header tech-font"><span>INTERFACE_LAYER</span><span>[LVL_04]</span></div>
+            <h3>FRONTEND</h3>
+            <ul class="skill-list tech-font">
+              <li style="--value: 95%">HTML5 / CSS3 <span class="cyan">95%</span></li>
+              <li style="--value: 85%">JavaScript (ES6+) <span class="cyan">85%</span></li>
+              <li>React / Next.js <span class="orange">Pending...</span></li>
+              <li style="--value: 80%">Tailwind / Bootstrap <span class="cyan">80%</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-header tech-font"><span>DATA_LAYER</span><span>[LVL_03]</span></div>
+            <h3>BACKEND &amp; CLOUD</h3>
+            <ul class="skill-list tech-font">
+              <li style="--value: 85%">Java / Spring Boot <span class="cyan">85%</span></li>
+              <li style="--value: 90%">Postman / API Design <span class="cyan">90%</span></li>
+              <li style="--value: 70%">Node.js / Express <span class="cyan">70%</span></li>
+              <li style="--value: 75%">Firebase / Firestore <span class="cyan">75%</span></li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <div class="card-header tech-font"><span>PHYSICAL_LAYER</span><span>[LVL_05]</span></div>
+            <h3>HARDWARE &amp; IOT</h3>
+            <ul class="skill-list tech-font">
+              <li style="--value: 90%">Arduino / ESP32 <span class="cyan">90%</span></li>
+              <li style="--value: 85%">C++ Embedded <span class="cyan">85%</span></li>
+              <li style="--value: 80%">Circuit Design <span class="cyan">80%</span></li>
+              <li style="--value: 75%">3D Printing / CAD <span class="cyan">75%</span></li>
+            </ul>
+          </article>
         </div>
+      </section>
 
-        <nav class="tech-font" style="font-size: 0.8rem;">
-            <a href="index.html" style="margin-right: 15px; text-decoration: none; color: #666;">/HOME</a>
-            <a href="templates.html" style="margin-right: 15px; text-decoration: none; color: #666;">/PLANTILLAS</a>
-            <a href="tutorials.html" style="margin-right: 15px; text-decoration: none; color: #666;">/TUTORIALES</a>
-            <a href="about.html" class="active-nav" style="text-decoration: none;">/SOBRE_MI_</a>
-        </nav>
+      <section class="section container container--narrow" aria-labelledby="logs-title">
+        <h2 id="logs-title" class="section-title tech-font" data-reveal>
+          <span>[03]</span> <span data-scramble>SYSTEM_LOGS</span>
+        </h2>
 
-        <div class="status-panel">
-            <span class="tech-font" style="font-size: 0.7rem; margin-right: 10px;">BIO_ONLINE</span>
-            <span class="status-indicator"></span>
-        </div>
-    </header>
-
-    <main>
-        <!-- HERO / BIO HEADER -->
-        <section class="hero profile-hero">
-            <div class="profile-header-content">
-                <p class="tech-font cyan">> ACCEDIENDO_DATOS_PERSONALES...</p>
-                <h1>
-                    PERFIL_DEL_<br>
-                    <span class="orange">DESARROLLADOR</span>
-                </h1>
-                <div class="bio-terminal">
-                    <p>
-                        <span class="prompt">user@system:~$</span> whoami<br>
-                        <span class="response">
-                            > Wilmer Choxom<br>
-                            > Estudiante de Ingeniería Mecánica @ USAC<br>
-                            > Desarrollador IoT & Full Stack Web<br>
-                            > Entusiasta de la automatización y robótica
-                        </span>
-                    </p>
-                </div>
+        <ol class="system-logs" data-timeline>
+          <li class="log-group" style="--c: #4dc4ff">
+            <h3 class="log-group-title tech-font">&gt; INICIOS_</h3>
+            <div class="log-entry" data-reveal>
+              <h4>Mundo de Arduino</h4>
+              <p>Primeros pasos con microcontroladores y lógica de programación.</p>
             </div>
-        </section>
-
-        <!-- ORIGIN STORY / BIO -->
-        <section class="about-section" style="margin-bottom: 80px;">
-            <div class="content-grid-2col">
-                <div class="text-block">
-                    <div class="section-title tech-font">
-                        <span>[01]</span> ORIGIN_STORY
-                    </div>
-                    <p class="lore-text">
-                        La ingeniería mecánica me enseñó cómo funciona el mundo físico, pero la programación me dio el
-                        poder para controlarlo.
-                        Mi pasión reside en la intersección entre el hardware y el software: desde diseñar mecanismos
-                        complejos hasta programar
-                        la lógica que les da vida impulsada por la nube.
-                    </p>
-                    <p class="lore-text">
-                        Actualmente enfocado en desarrollar soluciones de <span class="cyan">Internet de las Cosas
-                            (IoT)</span> accesibles y potentes,
-                        utilizando tecnologías web modernas para crear interfaces de control humano-máquina intuitivas.
-                    </p>
-                </div>
-                <div class="visual-block hologram-container">
-                    <!-- Photo Container with scanner effect -->
-                    <div class="hologram-circle"
-                        style="overflow: hidden; display: flex; align-items: center; justify-content: center; background: #000;">
-                        <!-- IMG PLACEHOLDER: Puedes cambiar src por tu foto real -->
-                        <img src="assets/images/profile-placeholder.jpg" alt="Profile"
-                            style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8; filter: grayscale(100%) contrast(1.2);">
-                    </div>
-
-                    <div class="tech-stats">
-                        <div class="stat-row">
-                            <span>INT</span>
-                            <div class="bar">
-                                <div class="fill" style="width: 90%;"></div>
-                            </div>
-                        </div>
-                        <div class="stat-row">
-                            <span>DEX</span>
-                            <div class="bar">
-                                <div class="fill" style="width: 75%;"></div>
-                            </div>
-                        </div>
-                        <div class="stat-row">
-                            <span>CRE</span>
-                            <div class="bar">
-                                <div class="fill" style="width: 85%;"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+          </li>
+          <li class="log-group" style="--c: var(--accent-orange)">
+            <h3 class="log-group-title tech-font">&gt; FORMACIÓN_UNIVERSITARIA_</h3>
+            <div class="log-entry" data-reveal>
+              <h4>Carrera de Ingeniería Mecánica</h4>
+              <p>Formación universitaria en ciencias exactas y diseño mecánico.</p>
             </div>
-        </section>
-
-        <!-- TECH STACK MATRIX -->
-        <section class="skills-section">
-            <div class="section-title tech-font">
-                <span>[02]</span> TECH_STACK_MATRIX
+          </li>
+          <li class="log-group" style="--c: #a5d6ff">
+            <h3 class="log-group-title tech-font">&gt; DESARROLLO_DE_SOFTWARE_</h3>
+            <div class="log-entry" data-reveal>
+              <h4>Desarrollo Frontend</h4>
+              <p>Creación de interfaces web interactivas y visualmente impactantes.</p>
             </div>
-
-            <div class="grid">
-                <!-- Card 0: Ingeniería Mecánica -->
-                <div class="card skill-card">
-                    <div class="card-header">
-                        <span>CORE_DISCIPLINE</span>
-                        <span>[LVL_MAX]</span>
-                    </div>
-                    <h3>INGENIERÍA MECÁNICA</h3>
-                    <p style="font-size: 0.8rem; color: #aaa; margin-bottom: 15px;">Licenciatura en Ingeniería Mecánica
-                    </p>
-                    <ul class="skill-list tech-font">
-                        <li>Diseño: <span class="cyan">Elementos, GD&T, Mecanismos</span></li>
-                        <li>Análisis: <span class="cyan">Esfuerzos, Fatiga, Fallas</span></li>
-                        <li>Térmico: <span class="cyan">Climatización, Termo</span></li>
-                        <li>Fluidos: <span class="cyan">Hidráulica, Mecánic Fluidos</span></li>
-                        <li>Materiales: <span class="cyan">Metalurgia, Manufactura</span></li>
-                    </ul>
-                </div>
-
-                <!-- Card 1: Frontend -->
-                <div class="card skill-card">
-                    <div class="card-header">
-                        <span>INTERFACE_LAYER</span>
-                        <span>[LVL_04]</span>
-                    </div>
-                    <h3>FRONTEND</h3>
-                    <ul class="skill-list tech-font">
-                        <li>HTML5 / CSS3 <span class="cyan">95%</span></li>
-                        <li>JavaScript (ES6+) <span class="cyan">85%</span></li>
-                        <li>React / Next.js <span class="orange">Pending...</span></li>
-                        <li>Tailwind / Bootstrap <span class="cyan">80%</span></li>
-                    </ul>
-                </div>
-
-                <!-- Card 2: Backend & Cloud -->
-                <div class="card skill-card">
-                    <div class="card-header">
-                        <span>DATA_LAYER</span>
-                        <span>[LVL_03]</span>
-                    </div>
-                    <h3>BACKEND & CLOUD</h3>
-                    <ul class="skill-list tech-font">
-                        <li>Java / Spring Boot <span class="cyan">85%</span></li>
-                        <li>Postman / API Design <span class="cyan">90%</span></li>
-                        <li>Node.js / Express <span class="cyan">70%</span></li>
-                        <li>Firebase / Firestore <span class="cyan">75%</span></li>
-                    </ul>
-                </div>
-
-                <!-- Card 3: Hardware & IoT -->
-                <div class="card skill-card">
-                    <div class="card-header">
-                        <span>PHYSICAL_LAYER</span>
-                        <span>[LVL_05]</span>
-                    </div>
-                    <h3>HARDWARE & IOT</h3>
-                    <ul class="skill-list tech-font">
-                        <li>Arduino / ESP32 <span class="cyan">90%</span></li>
-                        <li>C++ Embedded <span class="cyan">85%</span></li>
-                        <li>Circuit Design <span class="cyan">80%</span></li>
-                        <li>3D Printing / CAD <span class="cyan">75%</span></li>
-                    </ul>
-                </div>
+            <div class="log-entry" data-reveal>
+              <h4>Desarrollo Backend &amp; Cloud</h4>
+              <p>Implementación de servidores, APIs y bases de datos con Firebase y Vercel.</p>
             </div>
-        </section>
-
-        <!-- TIMELINE / LOGS -->
-        <section class="timeline-section">
-            <div class="section-title tech-font">
-                <span>[03]</span> SYSTEM_LOGS
+          </li>
+          <li class="log-group" style="--c: var(--accent-cyan)">
+            <h3 class="log-group-title tech-font">&gt; INTERNET_OF_THINGS_</h3>
+            <div class="log-entry" data-reveal>
+              <h4>Automatización y Robótica</h4>
+              <p>Integración de sistemas complejos y control avanzado.</p>
             </div>
+          </li>
+        </ol>
+      </section>
 
-            <div class="system-logs">
-                <!-- Group 1: Inicios -->
-                <div class="log-group">
-                    <h3 class="log-group-title tech-font" style="color: #4dc4ff;">> INICIOS_</h3>
-                    <div class="log-entry">
-                        <div class="log-content">
-                            <h4>Mundo de Arduino</h4>
-                            <p>Primeros pasos con microcontroladores y lógica de programación.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Group 2: Formación Universitaria -->
-                <div class="log-group">
-                    <h3 class="log-group-title tech-font" style="color: var(--accent-orange);">>
-                        FORMACIÓN_UNIVERSITARIA_</h3>
-                    <div class="log-entry">
-                        <div class="log-content">
-                            <h4>Carrera de Ingeniería Mecánica</h4>
-                            <p>Formación universitaria en ciencias exactas y diseño mecánico.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Group 3: Desarrollo de Software -->
-                <div class="log-group">
-                    <h3 class="log-group-title tech-font" style="color: #a5d6ff;">> DESARROLLO_DE_SOFTWARE_</h3>
-                    <div class="log-entry">
-                        <div class="log-content">
-                            <h4>Desarrollo Frontend</h4>
-                            <p>Creación de interfaces web interactivas y visualmente impactantes.</p>
-                        </div>
-                    </div>
-                    <div class="log-entry">
-                        <div class="log-content">
-                            <h4>Desarrollo Backend & Cloud</h4>
-                            <p>Implementación de servidores, APIs y bases de datos con Firebase y Vercel.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Group 4: IoT -->
-                <div class="log-group">
-                    <h3 class="log-group-title tech-font" style="color: var(--accent-cyan);">> INTERNET_OF_THINGS_</h3>
-                    <div class="log-entry">
-                        <div class="log-content">
-                            <h4>Automatización y Robótica</h4>
-                            <p>Integración de sistemas complejos y control avanzado.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section id="contacto" class="contact-section">
-            <div class="hero" style="padding: 0; margin-bottom: 20px;">
-                <h2 class="tech-font">CANALES_DE_COMUNICACIÓN</h2>
-                <p style="font-size: 0.9rem;">Conecta para colaboraciones, consultoría o desarrollo.</p>
-            </div>
-
-            <div class="social-grid">
-                <a href="#" target="_blank" class="social-btn">LINKEDIN <span class="orange">↗</span></a>
-                <a href="#" target="_blank" class="social-btn">GITHUB <span class="cyan">Wait...</span></a>
-                <a href="#" target="_blank" class="social-btn">INSTAGRAM <span>@</span></a>
-                <a href="#" target="_blank" class="social-btn">YOUTUBE <span>▶</span></a>
-                <a href="#" target="_blank" class="social-btn">TIKTOK <span>♪</span></a>
-                <a href="mailto:tuemail@gmail.com" class="social-btn" style="grid-column: span 2; border-color: #444;">
-                    ENVIAR CORREO (GMAIL) ✉
-                </a>
-            </div>
-        </section>
-
+      <!-- @include contact -->
     </main>
 
-    <footer>
-        <div class="footer-content tech-font">
-            <p class="dev-credit">
-                DESARROLLADO POR <span class="orange">WILMER CHOXOM</span>
-            </p>
-            <p class="uni-credit">
-                ESTUDIANTE ING. MECÁNICA <span class="cyan">@ USAC CUNOC</span>
-            </p>
-            <div class="tech-stack-mini">
-                FRONTEND • BACKEND • IOT • AUTOMATION
-            </div>
-            <p class="copyright">© 2026 WILMECHWARE // GUATEMALA</p>
-        </div>
-    </footer>
-
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/mobile-menu.js"></script>
-</body>
-
+    <!-- @include footer -->
+  </body>
 </html>

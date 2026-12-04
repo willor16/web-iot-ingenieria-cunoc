@@ -1,114 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <!-- @include head title="Ing. Mecánica & IoT | Portafolio — Wilmer Choxom" -->
+    <script type="module" src="/src/js/pages/home.js"></script>
+  </head>
+  <body data-page="home">
+    <!-- @include header active="home" -->
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ing. Mecatrónica & IoT | Portafolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Space+Mono:wght@400;700&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-
-<body>
-
-    <div class="top-system-bar tech-font">
-        <div class="dev-info">
-            <span class="orange">DEV_ID:</span> WILMER_CHOXOM
-            <span class="divider">|</span>
-            <span class="cyan">UNIT:</span> USAC_CUNOC
-        </div>
-        <div class="sys-version">
-            MECH_ENG_STUDENT <span class="blink">_</span>
-        </div>
-    </div>
-
-    <header>
-        <div class="logo tech-font">
-            MECH_ENG <span class="cyan">//</span> IOT_DEV
+    <main id="main">
+      <section class="hero hero--home container">
+        <div class="hero__content">
+          <p class="hero__kicker tech-font cyan" data-typewriter>&gt; INICIALIZANDO PORTAFOLIO...</p>
+          <h1 class="hero__title">
+            <span data-scramble>INGENIERÍA MECÁNICA</span><br />
+            <span class="orange">&amp;</span> <span data-scramble>INTERNET DE LAS COSAS</span>
+          </h1>
+          <p class="hero__lead" data-reveal style="--i: 2">
+            Desarrollo de interfaces de control avanzadas, integración de microcontroladores y arquitecturas
+            de datos en la nube (Vercel + Firebase). Conectando el mundo físico con el digital.
+          </p>
+          <div class="hero__actions" data-reveal style="--i: 3">
+            <a href="#proyectos" class="btn btn--cyan tech-font">VER_PROYECTOS ▼</a>
+            <a href="#contacto" class="btn btn--ghost tech-font">INICIAR_CONTACTO_</a>
+          </div>
         </div>
 
-        <nav class="tech-font" style="font-size: 0.8rem;">
-            <a href="index.html" class="active-nav" style="margin-right: 15px; text-decoration: none;">/HOME</a>
-            <a href="templates.html" style="margin-right: 15px; text-decoration: none; color: #666;">/PLANTILLAS</a>
-            <a href="tutorials.html" style="margin-right: 15px; text-decoration: none; color: #666;">/TUTORIALES</a>
-            <a href="about.html" style="text-decoration: none; color: #666;">/SOBRE_MI_</a>
-        </nav>
-
-        <div class="status-panel">
-            <span class="tech-font" style="font-size: 0.7rem; margin-right: 10px;">SYSTEM_READY</span>
-            <span class="status-indicator"></span>
+        <div class="hero__hud" aria-hidden="true" data-reveal style="--i: 4">
+          <div class="hud-ring">
+            <span class="hud-ring__orbit hud-ring__orbit--1"></span>
+            <span class="hud-ring__orbit hud-ring__orbit--2"></span>
+            <span class="hud-ring__orbit hud-ring__orbit--3"></span>
+            <span class="hud-ring__core tech-font">IoT</span>
+          </div>
+          <dl class="hud-stats tech-font">
+            <div>
+              <dt>PROYECTOS</dt>
+              <dd data-count="projects">0</dd>
+            </div>
+            <div>
+              <dt>PLANTILLAS</dt>
+              <dd data-count="templates">0</dd>
+            </div>
+            <div>
+              <dt>TUTORIALES</dt>
+              <dd data-count="tutorials">0</dd>
+            </div>
+          </dl>
         </div>
-    </header>
+      </section>
 
-    <main>
-        <section class="hero">
-            <p class="tech-font cyan">> INICIALIZANDO PORTAFOLIO...</p>
-            <h1>
-                INGENIERÍA MECÁNICA<br>
-                <span class="orange">&</span> INTERNET DE LAS COSAS
-            </h1>
-            <p>
-                Desarrollo de interfaces de control avanzadas, integración de microcontroladores
-                y arquitecturas de datos en la nube (Vercel + Firebase).
-                Conectando el mundo físico con el digital.
-            </p>
+      <section id="proyectos" class="section container" aria-labelledby="projects-title">
+        <h2 id="projects-title" class="section-title tech-font" data-reveal>
+          <span>[01]</span> <span data-scramble>PROYECTOS_DESPLEGADOS</span>
+        </h2>
+        <div id="project-grid" class="grid" data-reveal-group></div>
+      </section>
 
-            <a href="#contacto" class="social-btn"
-                style="display:inline-flex; width:auto; padding: 15px 30px; background: rgba(0, 243, 255, 0.1); border-color: var(--accent-cyan); color: var(--accent-cyan);">
-                INICIAR_CONTACTO_ ▼
-            </a>
-        </section>
-
-        <section class="projects-section">
-            <div class="section-title tech-font">
-                <span>[01]</span> PROYECTOS_DESPLEGADOS
-            </div>
-
-            <div id="project-grid-container" class="grid">
-                <p class="tech-font" style="color: #666;">CARGANDO_DATOS...</p>
-            </div>
-        </section>
-
-        <section id="contacto" class="contact-section">
-            <div class="hero" style="padding: 0; margin-bottom: 20px;">
-                <h2 class="tech-font">CANALES_DE_COMUNICACIÓN</h2>
-                <p style="font-size: 0.9rem;">Conecta para colaboraciones, consultoría o desarrollo.</p>
-            </div>
-
-            <div class="social-grid">
-                <a href="#" target="_blank" class="social-btn">LINKEDIN <span class="orange">↗</span></a>
-                <a href="#" target="_blank" class="social-btn">GITHUB <span class="cyan">Wait...</span></a>
-                <a href="#" target="_blank" class="social-btn">INSTAGRAM <span>@</span></a>
-                <a href="#" target="_blank" class="social-btn">YOUTUBE <span>▶</span></a>
-                <a href="#" target="_blank" class="social-btn">TIKTOK <span>♪</span></a>
-                <a href="mailto:tuemail@gmail.com" class="social-btn" style="grid-column: span 2; border-color: #444;">
-                    ENVIAR CORREO (GMAIL) ✉
-                </a>
-            </div>
-        </section>
+      <!-- @include contact -->
     </main>
 
-    <footer>
-        <div class="footer-content tech-font">
-            <p class="dev-credit">
-                DESARROLLADO POR <span class="orange">WILMER CHOXOM</span>
-            </p>
-            <p class="uni-credit">
-                ESTUDIANTE ING. MECÁNICA <span class="cyan">@ USAC CUNOC</span>
-            </p>
-            <div class="tech-stack-mini">
-                FRONTEND • BACKEND • IOT • AUTOMATION
-            </div>
-            <p class="copyright">© 2026 WILMECHWARE // GUATEMALA</p>
-        </div>
-    </footer>
-
-    <script src="assets/js/app.js"></script>
-    <script src="assets/js/mobile-menu.js"></script>
-</body>
-
+    <!-- @include footer -->
+  </body>
 </html>

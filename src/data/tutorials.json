@@ -27,11 +27,11 @@
     "id": "TUT-04",
     "title": "CONEXIÓN A FIREBASE REALTIME",
     "desc": "Conexión segura y envío de datos JSON en tiempo real a Google Firebase.",
-    "youtubeId": "9QozCA2DqV0", 
+    "youtubeId": "9QozCA2DqV0",
     "tags": ["Firebase", "Cloud", "ESP32"],
     "level": "INTERMEDIO"
   },
-   {
+  {
     "id": "TUT-05",
     "title": "SENSORES INDUCTIVOS INDUSTRIALES",
     "desc": "Integración de sensores de 24V con microcontroladores usando optoacopladores.",

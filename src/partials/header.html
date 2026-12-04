@@ -1,0 +1,42 @@
+<!-- @include topbar -->
+<header class="site-header" data-header>
+  <a href="/" class="logo tech-font" aria-label="Inicio">
+    <span class="logo__text" data-scramble-hover>MECH_ENG</span> <span class="cyan">//</span>
+    <span class="logo__text" data-scramble-hover>IOT_DEV</span>
+  </a>
+
+  <nav class="site-nav tech-font" aria-label="Principal" id="site-nav">
+    <a href="/" {{nav:home}}>/HOME</a>
+    <a href="/templates" {{nav:templates}}>/PLANTILLAS</a>
+    <a href="/tutorials" {{nav:tutorials}}>/TUTORIALES</a>
+    <a href="/about" {{nav:about}}>/SOBRE_MI_</a>
+  </nav>
+
+  <div class="status-panel tech-font">
+    <span>{{status|SYSTEM_READY}}</span>
+    <span class="status-indicator {{statusMode}}"></span>
+  </div>
+
+  <button
+    class="menu-toggle tech-font"
+    type="button"
+    aria-expanded="false"
+    aria-controls="mobile-menu"
+    data-menu-toggle
+  >
+    <span class="menu-toggle__label">[ MENU_ ]</span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" data-menu hidden>
+  <div class="mobile-menu__inner">
+    <p class="mobile-menu__title tech-font">&gt; NAVEGACIÓN_</p>
+    <nav class="mobile-menu__links tech-font" aria-label="Móvil">
+      <a href="/" {{nav:home}} style="--i: 0">/HOME</a>
+      <a href="/templates" {{nav:templates}} style="--i: 1">/PLANTILLAS</a>
+      <a href="/tutorials" {{nav:tutorials}} style="--i: 2">/TUTORIALES</a>
+      <a href="/about" {{nav:about}} style="--i: 3">/SOBRE_MI_</a>
+    </nav>
+    <button class="mobile-menu__close tech-font" type="button" data-menu-close>CERRAR [X]</button>
+  </div>
+</div>

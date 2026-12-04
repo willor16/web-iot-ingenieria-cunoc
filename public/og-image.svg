@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="g" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f3ff" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#050505"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <rect x="80" y="200" width="6" height="200" fill="#ff9900"/>
+  <text x="110" y="180" font-family="monospace" font-size="28" fill="#00f3ff">&gt; INICIALIZANDO PORTAFOLIO...</text>
+  <text x="110" y="280" font-family="monospace" font-weight="700" font-size="72" fill="#e0e0e0">INGENIERÍA MECÁNICA</text>
+  <text x="110" y="370" font-family="monospace" font-weight="700" font-size="72" fill="#e0e0e0"><tspan fill="#ff9900">&amp;</tspan> INTERNET DE LAS COSAS</text>
+  <text x="110" y="470" font-family="monospace" font-size="26" fill="#7d7d7d">WILMER CHOXOM // USAC CUNOC</text>
+</svg>
