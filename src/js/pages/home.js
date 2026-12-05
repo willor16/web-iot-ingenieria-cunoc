@@ -7,7 +7,8 @@ import tutorials from '../../data/tutorials.json';
 
 function projectCard(project) {
   const url = safeUrl(project.url);
-  const statusClass = `card__status card__status--${project.status === 'ONLINE' ? 'online' : 'beta'}`;
+  const variant = { ONLINE: 'online', REPO: 'repo' }[project.status] ?? 'beta';
+  const statusClass = `card__status card__status--${variant}`;
 
   return h(
     url ? 'a' : 'article',

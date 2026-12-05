@@ -1,6 +1,30 @@
 [
   {
     "id": "01",
+    "title": "SPACESCAN // NASA SPACE APPS 2026",
+    "desc": "Monitoreo de salud de la tripulación en misiones de espacio profundo: signos vitales, alertas clínicas y cabina interactiva, todo sin conexión a red.",
+    "tech": ["Python", "FastAPI", "Nuxt"],
+    "url": "https://github.com/willor16/wakax-nasa-challenge-2026",
+    "status": "REPO"
+  },
+  {
+    "id": "02",
+    "title": "CANIUNDO",
+    "desc": "¿Se puede deshacer? Antes de correr un comando te dice qué se perdería, qué hacer en su lugar y cómo recuperarlo. CLI, skill para Claude y web.",
+    "tech": ["TypeScript", "CLI", "npm"],
+    "url": "https://willor16.github.io/caniundo/",
+    "status": "ONLINE"
+  },
+  {
+    "id": "03",
+    "title": "BEFOREOPEN",
+    "desc": "Muestra qué código ejecutaría un repositorio en tu máquina antes de abrirlo: hooks, tareas del editor, scripts de instalación y servidores MCP.",
+    "tech": ["TypeScript", "Seguridad", "GitHub Action"],
+    "url": "https://github.com/willor16/beforeopen",
+    "status": "REPO"
+  },
+  {
+    "id": "04",
     "title": "MONITOREO DE VIBRACIÓN",
     "desc": "Análisis espectral y monitoreo en tiempo real de maquinaria rotativa.",
     "tech": ["IoT", "Firebase", "Web App"],
@@ -8,7 +32,7 @@
     "status": "ONLINE"
   },
   {
-    "id": "02",
+    "id": "05",
     "title": "RIEGO INTELIGENTE",
     "desc": "Sistema de riego automatizado mediante sensores y la API satelital Open-Meteo.",
     "tech": ["Vercel", "Mechanical Eng", "Calc"],
@@ -16,7 +40,7 @@
     "status": "ONLINE"
   },
   {
-    "id": "03",
+    "id": "06",
     "title": "RESISTENCIA DE MATERIALES",
     "desc": "Cálculo computacional de esfuerzos, deformaciones y propiedades mecánicas.",
     "tech": ["Vercel", "Civil Eng", "Calc"],
@@ -24,7 +48,7 @@
     "status": "ONLINE"
   },
   {
-    "id": "04",
+    "id": "07",
     "title": "VIBRACIONES 2025 (SS)",
     "desc": "Dashboard de nueva generación para gestión de datos vibracionales.",
     "tech": ["Next.js", "Analytics", "Beta"],

@@ -292,6 +292,10 @@
   color: var(--accent-orange);
 }
 
+.card__status--repo {
+  color: var(--accent-cyan);
+}
+
 .card__arrow {
   display: inline-block;
   margin-left: 6px;

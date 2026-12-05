@@ -69,7 +69,7 @@ Los recursos sin `url` se ven deshabilitados.
 
 ### Proyectos — `src/data/projects.json`
 
-`status` puede ser `ONLINE` o `BETA`.
+`status` puede ser `ONLINE` (sitio en línea), `REPO` (solo código en GitHub) o `BETA`. Se muestran en el orden del archivo.
 
 ### Foto de perfil
 
