@@ -19,7 +19,7 @@ body {
   font-family: var(--font-body);
   line-height: 1.5;
   min-height: 100vh;
-  min-height: 100dvh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   overflow-x: clip;
@@ -33,6 +33,13 @@ body {
 
 main {
   flex: 1;
+}
+
+/* Títulos como CANALES_DE_COMUNICACIÓN son una sola "palabra": que puedan partirse si no caben. */
+h1,
+h2,
+h3 {
+  overflow-wrap: anywhere;
 }
 
 img,

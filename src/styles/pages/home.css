@@ -5,6 +5,7 @@
   align-items: center;
   gap: clamp(32px, 5vw, 80px);
   min-height: min(78vh, 760px);
+  min-height: min(78svh, 760px);
 }
 
 .hero__hud {
@@ -138,6 +139,7 @@
   justify-content: center;
   gap: 20px;
   min-height: 60vh;
+  min-height: 60svh;
   padding-block: var(--section-y);
 }
 

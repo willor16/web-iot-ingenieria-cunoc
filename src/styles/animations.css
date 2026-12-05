@@ -143,20 +143,40 @@ body::after {
     --glow var(--dur);
 }
 
-/* --- TYPEWRITER --- */
-.is-typing::after {
+/* --- TYPEWRITER ---
+   El texto completo siempre ocupa su lugar (lo no escrito queda invisible),
+   así la altura no cambia mientras se escribe. */
+.tw-rest {
+  visibility: hidden;
+}
+
+.tw-caret {
+  position: relative;
+}
+
+.tw-caret::after {
   content: '';
-  display: inline-block;
+  position: absolute;
+  left: 2px;
+  bottom: 0.1em;
   width: 0.6em;
-  height: 1em;
-  margin-left: 2px;
-  vertical-align: -0.15em;
   border-bottom: 2px solid currentColor;
   animation: caret 0.8s steps(1) infinite;
 }
 
-/* --- SCRAMBLE --- */
+/* --- SCRAMBLE ---
+   Cada letra sin resolver conserva su ancho original (transparente) y el glifo
+   aleatorio se dibuja encima: el título no cambia de tamaño ni de líneas. */
 .scramble-char {
+  position: relative;
+  color: transparent;
+}
+
+.scramble-char::after {
+  content: attr(data-glyph);
+  position: absolute;
+  inset: 0;
+  text-align: center;
   color: var(--accent-cyan);
   opacity: 0.7;
 }

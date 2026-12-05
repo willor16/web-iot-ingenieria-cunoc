@@ -14,6 +14,7 @@ export function initFilters({ grid, items, match, render, param, countLabel }) {
   const buttons = qsa('.filter-btn');
   const counter = qs('[data-filter-count]');
   const values = buttons.map((b) => b.dataset.filter);
+  let release = 0;
 
   const apply = (value, { animate = true } = {}) => {
     const list = value === 'all' ? items : items.filter((item) => match(item, value));
@@ -35,7 +36,10 @@ export function initFilters({ grid, items, match, render, param, countLabel }) {
       return;
     }
 
-    // Leave → swap → enter (staggered).
+    // Leave → swap → enter (staggered). The grid keeps its height during the
+    // swap so the page does not collapse for a frame and jump the scroll.
+    clearTimeout(release);
+    grid.style.minHeight = `${grid.offsetHeight}px`;
     grid.classList.remove('is-entering');
     grid.classList.add('is-leaving');
     setTimeout(() => {
@@ -47,6 +51,7 @@ export function initFilters({ grid, items, match, render, param, countLabel }) {
       grid.classList.remove('is-leaving');
       grid.classList.add('is-entering');
       setTimeout(() => grid.classList.remove('is-entering'), 900);
+      release = setTimeout(() => (grid.style.minHeight = ''), 700);
     }, 180);
   };
 
