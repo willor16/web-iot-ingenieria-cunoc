@@ -6,13 +6,29 @@ import { initScramble } from './lib/scramble.js';
 import { initTypewriter } from './lib/typewriter.js';
 import { initTilt } from './lib/tilt.js';
 
-/** Sticky header gets compact after scrolling a bit. */
+/**
+ * Sticky header gets a solid background after scrolling a bit. Only its look
+ * changes (never its height) and the two thresholds differ, so it cannot flicker.
+ */
 function initHeader() {
   const header = qs('[data-header]');
   if (!header) return;
-  const update = () => header.classList.toggle('is-scrolled', window.scrollY > 40);
+  let scrolled = false;
+  let frame = 0;
+  const update = () => {
+    const y = window.scrollY;
+    const next = scrolled ? y > 16 : y > 48;
+    if (next !== scrolled) header.classList.toggle('is-scrolled', (scrolled = next));
+  };
   update();
-  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener(
+    'scroll',
+    () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(update);
+    },
+    { passive: true },
+  );
 }
 
 /** Live clock in the top system bar. */

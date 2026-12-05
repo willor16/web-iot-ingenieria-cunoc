@@ -6,7 +6,8 @@ const running = new WeakMap();
 
 /**
  * "Decode" effect: each character cycles through random glyphs before settling.
- * Preserves the element's final text exactly.
+ * Preserves the element's final text exactly and never changes its size:
+ * unresolved characters stay in place (transparent) with the glyph drawn on top.
  */
 export function scramble(el, { duration = 900 } = {}) {
   if (!el || prefersReducedMotion()) return Promise.resolve();
@@ -33,10 +34,11 @@ export function scramble(el, { duration = 900 } = {}) {
         } else {
           if (pending) out.append(pending);
           pending = '';
+          // Keep the real character (invisible) so the line never reflows.
           const span = document.createElement('span');
           span.className = 'scramble-char';
-          span.setAttribute('aria-hidden', 'true');
-          span.textContent = GLYPHS[(Math.random() * GLYPHS.length) | 0];
+          span.dataset.glyph = GLYPHS[(Math.random() * GLYPHS.length) | 0];
+          span.textContent = ch;
           out.append(span);
         }
       });
